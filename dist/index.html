@@ -1,1 +1,45 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="黄旭升副教授个人学术网站"><title>黄旭升｜副教授 · 建筑设计与理论</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css?v=20261018"></head><body><div id="site"></div><script type="module" src="js/app.js?v=20261018"></script></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>首页 | Urban Palimpsest Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font-family:Georgia,"Songti SC",SimSun,serif}header{height:100px;display:flex;align-items:center;justify-content:space-between;padding:0 3.5%;gap:24px}.brand{font-size:22px;text-decoration:none;white-space:nowrap}nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}nav a{color:inherit;text-decoration:none;font-size:15px}nav a.active{border-bottom:1px solid;padding-bottom:6px}.about{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:80px 3.5% 100px;align-items:start}.bio{padding-top:110px;max-width:520px}.bio h1{font-size:32px;font-weight:400;margin:0 0 24px}.bio p{font-size:16px;line-height:1.85;margin:0 0 18px}.portrait img{width:100%;height:auto;display:block}footer{padding:45px 4%;display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;font-size:14px}footer a{color:inherit}@media(max-width:700px){header{height:auto;display:block;padding:24px 20px}.brand{display:block;margin-bottom:18px}nav{gap:14px}.about{display:flex;flex-direction:column-reverse;gap:25px;padding:24px 20px 60px}.bio{padding:0}.bio h1{font-size:28px}footer{flex-direction:column}}
+.home{padding:85px 3.5% 100px;max-width:1600px;margin:auto}.intro{display:grid;grid-template-columns:1fr 2fr;gap:8%;align-items:start}.home h1{font-size:40px;font-weight:400;margin:0 0 16px}.english{font-size:24px;margin:0}.home p{line-height:1.95}.statement{font-size:17px;margin:0}.directions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4%;margin-top:85px;padding-top:32px;border-top:1px solid #ccc}.directions h2{font-size:23px;font-weight:400;margin:0 0 18px}.directions p{font-size:16px;margin:0}@media(max-width:1000px){.directions{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.intro{grid-template-columns:1fr;gap:32px}}@media(max-width:600px){.home{padding:45px 20px 60px}.home h1{font-size:32px}.directions{grid-template-columns:1fr;margin-top:45px}}
+
+/* Centered, single-column home layout. */
+.home{max-width:900px;padding:70px 40px 100px;margin:0 auto}
+.intro{display:flex;flex-direction:column;align-items:center;gap:38px}
+.intro>div{text-align:center;width:100%}
+.home h1{text-align:center;margin:0 0 14px}
+.english{text-align:center}
+.statement{width:100%;text-align:left;line-height:2}
+.directions{display:flex;flex-direction:column;gap:44px;margin-top:55px;padding-top:40px}
+.directions article{width:100%}
+.directions h2{text-align:left;margin:0 0 18px}
+.directions p{text-align:left;line-height:2}
+@media(max-width:600px){.home{padding:40px 24px 60px}.intro{gap:28px}.directions{gap:34px;margin-top:36px;padding-top:30px}}
+
+.home-figure{margin:0 auto;width:100%;text-align:center}.home-figure img{display:block;width:100%;height:auto;margin:0 auto}.home-figure figcaption{font-size:13px;line-height:1.8;margin-top:12px;color:#555}.home-figure a{color:inherit;text-underline-offset:3px}.palimpsest-images{display:flex;flex-direction:column;gap:40px;margin-top:44px}.palimpsest-images .home-figure{max-width:665px}.palimpsest-images .chinese-leaf{max-width:380px}
+
+
+/* Two vertically stacked homepage images. */
+.home-gallery{width:78%;max-width:1056px;margin:35px auto 0;display:flex;flex-direction:column;gap:36px}
+.home-gallery figure{margin:0;width:100%}.home-gallery img{display:block;width:100%;height:auto}
+.home-gallery figcaption{text-align:center;font-size:13px;line-height:1.8;color:#555;margin-top:12px}
+.home-gallery .image-sources{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin-top:6px}
+.home-gallery .image-sources{display:block}.image-sources p{margin:6px 0}
+.home{background:rgba(255,255,255,.82)}
+@media(max-width:700px){.home-gallery{width:82%;margin-top:24px;gap:28px}}
+.document-gallery{margin-top:0;margin-bottom:70px}</style><style>
+/* Use one lining numeral face without changing Chinese or Latin letterforms. */
+@font-face{font-family:LabNumerals;src:local("Times New Roman");font-style:normal;font-weight:400;unicode-range:U+0030-0039}
+@font-face{font-family:LabNumerals;src:local("Times New Roman Bold");font-style:normal;font-weight:700;unicode-range:U+0030-0039}
+body{font-family:LabNumerals,Georgia,"Songti SC",SimSun,serif;font-variant-numeric:lining-nums tabular-nums}
+input,textarea,select,button{font-family:inherit;font-variant-numeric:lining-nums tabular-nums}
+html{scrollbar-gutter:stable}
+.footer-address{white-space:nowrap}
+body>header{position:sticky;top:0;z-index:100;background:#fff;height:100px;min-height:100px;display:flex;align-items:center;justify-content:space-between;padding:0 3.5%;gap:24px}
+body>header .brand{display:block;margin:0;color:#111;font-size:22px;font-weight:400;line-height:1.5;text-decoration:none;white-space:nowrap}
+body>header nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:0}
+body>header nav a{display:inline-block;margin:0;padding:6px 0;border:0;border-bottom:1px solid transparent;color:#111;font-size:15px;font-weight:400;line-height:1.5;text-decoration:none;white-space:nowrap}
+body>header nav a:visited{color:#111}
+body>header nav a:hover,body>header nav a[aria-current="page"]{border-bottom-color:currentColor}
+body>header nav a:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+@media(max-width:700px){body>header{height:auto;min-height:0;display:block;padding:24px 20px}body>header .brand{margin:0 0 18px}body>header nav{margin:0;gap:14px}}
+</style><style>body>header .brand,body>header nav a,body>header nav a:visited{color:#111}body>header{position:sticky;top:0;z-index:100;background:#fff}</style></head><body><header><a class="brand" href="index.html">Urban Palimpsest Lab</a><nav><a href="index.html" class="active" aria-current="page">首页</a><a href="team.html">团队</a><a href="publications.html">文章</a><a href="lectures.html">讲座</a><a href="projects.html">研究</a><a href="teaching.html">教学</a><a href="commercial.html">近代商业空间</a><a href="contact.html">联系</a></nav></header><section class="home-gallery" aria-label="首页图片"><figure><img src="media/home/nanjing-map.png" alt="南京地图叠写；地图来源：南京地图1907、南京地图1929、南京地图1948、南京卫星地图"><figcaption>南京地图叠写；地图来源：南京地图1907、南京地图1929、南京地图1948、南京卫星地图</figcaption></figure></section><main class="home"><section class="intro"><div><h1>层城实验室</h1><p class="english">Urban Palimpsest Lab</p></div><p class="statement">城市不是一天建成的。叠写本（palimpsest）原是古希腊罗马的用语，指一种反复使用的书写表面：刮去先前的字迹，羊皮纸便可再次书写，而旧迹仍隐约可辨。中国也有自己的叠写传统——简牍以书刀削去表层重写，敦煌写本在废弃公文的纸背抄经，宋元刻书则以官府旧牍的纸背印书。城市亦是如此：历经营建与改写，仍保留着历代规划、建筑和日常生活挥之不去的痕迹。1845 年，英国作家托马斯·德·昆西（Thomas De Quincey）在《人脑的叠写本》中将 palimpsest 引申为记忆的隐喻，弗洛伊德、德里达相继引申了这一观念。中国的昆仑神话则说“层城九重，其高几里？”层城实验室关注四个方向的研究——城市建筑、城市空间、城市历史与城市更新，将设计与研究视为历史变迁中物质的建构、文化的想象、过往的残留与瞬间的累积。</p></section><section class="directions"><article><h2>城市建筑</h2><p>建筑是城市的一部分，而非城市的孤立物。&quot;从城市到建筑&quot;的设计原则与方法，通过对场所、结构、表皮、计划、材料五个基本问题的重建，强调建筑设计的复杂性与连贯性，建立对建筑的场所价值与可持续性的理解。</p></article><article><h2>城市空间</h2><p>城市空间元素的类型与形态记录了城市发展的过程。借助图绘、数据与人工智能的分析，我们得以加深对城市的理解，重建城市的秩序，促进居民的公共生活。</p></article><article><h2>城市历史</h2><p>认知城市的基础是城市的历史。一切城市史都是当代史：它既体现着我们今天对城市的态度，也保存着古代的生活智慧与东方的城市理想。</p></article><article><h2>城市更新</h2><p>城市的发展史总是激进的快速建设与缓慢的更新相交替。城市不可能永远处于大拆大建之中；如何在渐进的发展中织补城市肌理，是在城市这部叠写本上写下今天答案的方式。</p></article></section></main><section class="home-gallery document-gallery" aria-label="文献图片"><figure><img src="media/home/palimpsest-combined.png" alt="阿基米德重写本和上海图书馆藏宋刻元公文纸印本"><figcaption>阿基米德重写本和上海图书馆藏宋刻元公文纸印本<div class="image-sources"><p>阿基米德重写本：13世纪的祈祷书文字覆盖着10世纪抄写的阿基米德著作，底层文字与几何图仍隐约可辨。</p><p>上海图书馆藏宋刻元公文纸印本：图版采自《上海图书馆藏宋本图录（修订本）》，上海古籍出版社，2022。</p></div></figcaption></figure></section><footer><span>Urban Palimpsest Lab</span><a href="mailto:huang_xusheng@seu.edu.cn">huang_xusheng@seu.edu.cn</a><span class="footer-address">东南大学建筑学院 中国南京</span></footer></body></html>
