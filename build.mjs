@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const dist=path.join(root,'dist');
 fs.mkdirSync(dist,{recursive:true});
-for(const dir of ['media','pdf'])fs.cpSync(path.join(root,dir),path.join(dist,dir),{recursive:true});
+for(const dir of ['media','pdf']){const source=path.join(root,dir);if(fs.existsSync(source))fs.cpSync(source,path.join(dist,dir),{recursive:true});}
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const navigationStyle=`
 /* Use one lining numeral face without changing Chinese or Latin letterforms. */
