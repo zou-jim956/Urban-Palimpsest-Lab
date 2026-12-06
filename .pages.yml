@@ -2,1872 +2,3328 @@ media:
   input: media
   output: media
 content:
-  - name: lectures
-    label: 讲座
-    type: file
-    path: content/lectures.json
-    format: json
-    fields:
-      - { name: text_138, label: "ISUF讲座：标题", type: text }
-      - { name: text_139, label: "ISUF讲座：姓名与年份", type: text }
-      - { name: text_140, label: "ISUF讲座：会议主题", type: text }
-      - { name: link_113, label: "ISUF讲座：链接", type: text }
-      - { name: image_013, label: "ISUF讲座：封面", type: image }
-      - { name: alt_013, label: "ISUF讲座：封面说明", type: text }
-      - { name: text_135, label: "MIT讲座：标题", type: text }
-      - { name: text_136, label: "MIT讲座：会议名称", type: text }
-      - { name: text_137, label: "MIT讲座：地点", type: text }
-      - { name: link_112, label: "MIT讲座：链接", type: text }
-      - { name: image_012, label: "MIT讲座：封面", type: image }
-      - { name: alt_012, label: "MIT讲座：封面说明", type: text }
-      - { name: text_129, label: "议题与方法——建筑学二年级设计教学探讨", type: text }
-      - { name: text_130, label: "黄旭升｜2025.10.14｜北京建筑大学，学术午餐", type: text }
-      - { name: link_110, label: "议题与方法——建筑学二年级设计教学探讨链接", type: text }
-      - { name: image_010, label: "议题与方法——建筑学二年级设计教学探讨封面", type: image }
-      - { name: alt_010, label: "议题与方法——建筑学二年级设计教学探讨图片说明", type: text }
-      - { name: text_134, label: "建筑设计理论与方法：系列名称", type: text }
-      - { name: text_131, label: "建筑设计理论与方法——平面组织与立面逻辑", type: text }
-      - { name: text_132, label: "黄旭升｜2024.03.27｜河南理工大学建筑与艺术设计学院", type: text }
-      - { name: link_111, label: "建筑设计理论与方法——平面组织与立面逻辑链接", type: text }
-      - { name: image_011, label: "建筑设计理论与方法——平面组织与立面逻辑封面", type: image }
-      - { name: alt_011, label: "建筑设计理论与方法——平面组织与立面逻辑图片说明", type: text }
-      - { name: text_127, label: "开始设计：标题", type: text }
-      - { name: text_133, label: "开始设计：会议地点", type: text }
-      - { name: text_128, label: "开始设计：会议名称", type: text }
-      - { name: link_109, label: "开始设计：会议链接", type: text }
-      - { name: image_009, label: "开始设计：封面", type: image }
-      - { name: alt_009, label: "开始设计：封面说明", type: text }
-      - { name: link_000, label: "index.html", type: text }
-      - { name: text_001, label: "Urban Palimpsest Lab", type: text }
-      - { name: text_048, label: "Urban Palimpsest Lab", type: text }
-      - { name: link_026, label: "mailto:huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_049, label: "huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_050, label: "东南大学建筑学院", type: text }
-      - { name: text_051, label: "南京，中国", type: text }
-      - { name: text_000, label: "讲座 | Urban Palimpsest Lab", type: text }
-      - { name: text_007, label: "讲座", type: text }
-      - { name: text_008, label: "Lectures", type: text }
-      - { name: text_100, label: "界定首都：八国联军侵华后北京空间生产与想象的争夺，1900—1937", type: text }
-      - { name: text_101, label: "黄旭升｜2026｜美国城市与区域规划史学会（SACRPH）第21届全国规划史大会", type: text }
-      - { name: text_102, label: "辛辛那提大学，美国俄亥俄州辛辛那提", type: text }
-      - { name: link_100, label: "https://sacrph.org/conference-2026", type: text }
-      - { name: image_000, label: "media/lectures/sacrph-2026.jpg", type: image }
-      - { name: alt_000, label: "美国城市与区域规划史学会（SACRPH）第21届全国规划史大会会议手册封面", type: text }
-      - { name: text_103, label: "商业、治理与政治：晚清及民国时期中国的劝业展览与市场", type: text }
-      - { name: text_104, label: "黄旭升｜2026｜国际规划史学会（IPHS）第21届双年会：“亚特兰大十字路口”", type: text }
-      - { name: text_105, label: "佐治亚理工学院，美国佐治亚州亚特兰大", type: text }
-      - { name: link_101, label: "https://design.gatech.edu/iphs2026", type: text }
-      - { name: text_106, label: "街道、林荫大道与设防空间：现代城市空间在传统北京的转译", type: text }
-      - { name: text_107, label: "黄旭升｜2023｜“什么是建筑研究？”第三届苏黎世联邦理工学院—东南大学博士生交流论坛", type: text }
-      - { name: text_108, label: "苏黎世联邦理工学院，瑞士苏黎世", type: text }
-      - { name: link_102, label: "https://arch.seu.edu.cn/2023/1025/c9122a469787/page.htm", type: text }
-      - { name: text_109, label: "关系：关于中国建筑教学内容与方法的个人观察", type: text }
-      - { name: text_110, label: "黄旭升｜2023｜“基于知识的建筑：建筑学二年级设计教学方法”研讨会", type: text }
-      - { name: text_111, label: "东南大学，中国南京", type: text }
-      - { name: link_103, label: "https://arch.seu.edu.cn/jz_en/2023/0320/c41158a438908/p", type: text }
-      - { name: text_112, label: "价值、方法与创造力：关于设计能力作为建筑基础教育核心的思考", type: text }
-      - { name: text_113, label: "黄旭升｜2023｜“建筑101：追问基础”国际会议", type: text }
-      - { name: text_114, label: "纽卡斯尔大学建筑、规划与景观学院，英国纽卡斯尔", type: text }
-      - { name: link_104, label: "https://msd.unimelb.edu.au/belt/home/events/call-for-pa", type: text }
-      - { name: text_115, label: "城市建筑：东南大学二年级基础教学与设计方法探讨", type: text }
-      - { name: text_116, label: "黄旭升｜2022｜中国高等学校建筑教育学术研讨会；收录于《中国高等学校建筑教育学术研讨会论文集》", type: text }
-      - { name: text_117, label: "北京：中国建筑工业出版社", type: text }
-      - { name: link_105, label: "link_105", type: text }
-      - { name: text_118, label: "争议之地：民国北京的东安市场", type: text }
-      - { name: text_119, label: "黄旭升｜2019｜美国建筑史学会（SAH）第72届国际年会", type: text }
-      - { name: text_120, label: "美国罗得岛州普罗维登斯", type: text }
-      - { name: link_106, label: "https://sah.org/2019/01/08/society-of-architectural-his", type: text }
-      - { name: image_006, label: "media/lectures/sah-2019.jpg", type: image }
-      - { name: alt_006, label: "美国建筑史学会（SAH）第72届国际年会征集通知封面", type: text }
-      - { name: text_121, label: "一种设计方法：迪特玛·埃伯勒教授在东南大学的教学", type: text }
-      - { name: text_122, label: "黄旭升｜2019｜“当代建筑研究前沿”苏黎世联邦理工学院—东南大学博士生交流论坛", type: text }
-      - { name: text_123, label: "东南大学，中国南京", type: text }
-      - { name: link_107, label: "https://arch.seu.edu.cn/2019/0520/c9118a273996/page.htm", type: text }
-      - { name: text_124, label: "自发与规训——以北京天桥为例的近代城市空间史研究", type: text }
-      - { name: text_125, label: "黄旭升｜2018｜“壹江肆城”建筑院校青年学者论坛", type: text }
-      - { name: text_126, label: "同济大学，中国上海", type: text }
-      - { name: link_108, label: "https://caup.tongji.edu.cn/bd/c4/c33362a310724/page.htm", type: text }
-      - { name: image_001, label: "国际规划史学会（IPHS）第21届双年会：“亚特兰大十字路口”封面", type: image }
-      - { name: alt_001, label: "国际规划史学会（IPHS）第21届双年会：“亚特兰大十字路口”封面替代文字", type: text }
-      - { name: image_002, label: "“什么是建筑研究？”第三届苏黎世联邦理工学院—东南大学博士生交流论坛封面", type: image }
-      - { name: alt_002, label: "“什么是建筑研究？”第三届苏黎世联邦理工学院—东南大学博士生交流论坛封面替代文字", type: text }
-      - { name: image_003, label: "“基于知识的建筑：建筑学二年级设计教学方法”研讨会封面", type: image }
-      - { name: alt_003, label: "“基于知识的建筑：建筑学二年级设计教学方法”研讨会封面替代文字", type: text }
-      - { name: image_004, label: "“建筑101：追问基础”国际会议封面", type: image }
-      - { name: alt_004, label: "“建筑101：追问基础”国际会议封面替代文字", type: text }
-      - { name: image_005, label: "中国高等学校建筑教育学术研讨会；收录于《中国高等学校建筑教育学术研讨会论文集》封面", type: image }
-      - { name: alt_005, label: "中国高等学校建筑教育学术研讨会；收录于《中国高等学校建筑教育学术研讨会论文集》封面替代文字", type: text }
-      - { name: image_007, label: "“当代建筑研究前沿”苏黎世联邦理工学院—东南大学博士生交流论坛封面", type: image }
-      - { name: alt_007, label: "“当代建筑研究前沿”苏黎世联邦理工学院—东南大学博士生交流论坛封面替代文字", type: text }
-      - { name: image_008, label: "“壹江肆城”建筑院校青年学者论坛封面", type: image }
-      - { name: alt_008, label: "“壹江肆城”建筑院校青年学者论坛封面替代文字", type: text }
-  - name: contact
-    label: 联系
-    type: file
-    path: content/contact.json
-    format: json
-    fields:
-      - { name: text_007, label: 页面标题, type: string }
-      - { name: text_008, label: 姓名, type: string }
-      - { name: text_009, label: 邮箱显示文字, type: string }
-      - { name: link_006, label: 邮箱链接（以 mailto: 开头）, type: string }
-      - { name: text_010, label: 单位, type: string }
-      - { name: text_011, label: 所在城市, type: string }
-      - { name: text_012, label: 教师主页按钮文字, type: string }
-      - { name: link_007, label: 教师主页链接, type: string }
-      - { name: text_000, label: 浏览器标题, type: string }
-      - { name: link_000, label: 站点名称链接, type: string }
-      - { name: text_001, label: 站点名称, type: string }
-      - { name: link_001, label: 关于链接, type: string }
-      - { name: text_002, label: 关于文字, type: string }
-      - { name: link_002, label: 文章链接, type: string }
-      - { name: text_003, label: 文章文字, type: string }
-      - { name: link_003, label: 研究链接, type: string }
-      - { name: text_004, label: 研究文字, type: string }
-      - { name: link_004, label: 教学链接, type: string }
-      - { name: text_005, label: 教学文字, type: string }
-      - { name: link_005, label: 联系页链接, type: string }
-      - { name: text_006, label: 联系文字, type: string }
-      - { name: text_013, label: 页脚名称, type: string }
-      - { name: link_008, label: 页脚邮箱链接, type: string }
-      - { name: text_014, label: 页脚邮箱文字, type: string }
-      - { name: text_015, label: 页脚单位, type: string }
-      - { name: text_016, label: 页脚城市, type: string }
-  - name: index
-    label: 首页
-    type: file
-    path: content/index.json
-    format: json
-    fields:
-      - { name: text_034, label: "阿基米德重写本来源说明", type: text }
-      - { name: text_035, label: "宋刻元公文纸印本来源说明", type: text }
-      - { name: image_013, label: "文献拼接图", type: image }
-      - { name: alt_013, label: "文献拼接图说明", type: text }
-      - { name: text_033, label: "文献拼接图名称", type: text }
-      - { name: text_000, label: "首页 | Urban Palimpsest Lab", type: text }
-      - { name: text_001, label: "Urban Palimpsest Lab", type: text }
-      - { name: text_002, label: "团队", type: text }
-      - { name: text_003, label: "文章", type: text }
-      - { name: text_004, label: "研究", type: text }
-      - { name: text_005, label: "教学", type: text }
-      - { name: text_006, label: "联系", type: text }
-      - { name: text_007, label: "层城实验室", type: text }
-      - { name: text_008, label: "Urban Palimpsest Lab", type: text }
-      - { name: text_009, label: "城市不是一天建成的。叠写本（palimpsest）原是古希腊罗马的用语", type: text }
-      - { name: text_011, label: "Urban Palimpsest Lab", type: text }
-      - { name: link_006, label: "mailto:huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_012, label: "huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_013, label: "东南大学建筑学院", type: text }
-      - { name: text_014, label: "南京，中国", type: text }
-      - { name: text_020, label: "城市建筑", type: text }
-      - { name: text_021, label: "建筑是城市的一部分，而非城市的孤立物。\"从城市到建筑\"的设计原则与方法", type: text }
-      - { name: text_022, label: "城市空间", type: text }
-      - { name: text_023, label: "城市空间元素的类型与形态记录了城市发展的过程。借助图绘（mapping", type: text }
-      - { name: text_024, label: "城市历史", type: text }
-      - { name: text_025, label: "认知城市的基础是城市的历史。一切城市史都是当代史：它既体现着我们今天对", type: text }
-      - { name: text_026, label: "城市更新", type: text }
-      - { name: text_027, label: "城市的发展史总是激进的快速建设与缓慢的更新相交替。城市不可能永远处于大", type: text }
-      - { name: image_010, label: "首页图片：media/home/nanjing-map.png", type: image }
-      - { name: alt_010, label: "首页图注：南京历史地图与卫星影像叠合", type: text }
-      - { name: image_011, label: "首页图片：media/home/archimedes-palimpsest.jpg", type: image }
-      - { name: alt_011, label: "首页图注：阿基米德重写本", type: text }
-      - { name: image_012, label: "首页图片：media/home/libu-yunlue.png", type: image }
-      - { name: alt_012, label: "首页图注：增修互注礼部韵略书叶与纸背公文对照", type: text }
-      - { name: text_030, label: "首页图注：南京历史地图叠合", type: text }
-      - { name: text_031, label: "首页图注：阿基米德重写本", type: text }
-      - { name: text_032, label: "首页图注：上海图书馆藏宋刻元公文纸印本《增修互注礼部韵略》", type: text }
-      - { name: link_010, label: "首页图注：https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg", type: text }
-      - { name: link_011, label: "首页图注：https://trueart-content.oss-cn-shanghai.aliyuncs.com/20221025/191944075_640.jpg", type: text }
+- name: commercial
+  label: 中文 · commercial
+  type: file
+  path: content/commercial.json
+  format: json
+  fields:
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_008
+    label: link_008 · mailto:huang_xusheng@seu.edu.cn
+    type: string
   - name: text_000
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：黄旭升"
-        type: text
-      - name: text_008
-        label: "文字：黄旭升，东南大学建筑学院副教授、硕士生导师。东南大学建筑学硕士，苏黎世联邦理工学院（ETH"
-        type: text
-      - name: text_009
-        label: "文字：研究方向为建筑设计与理论、城市设计与理论、建筑设计教学法；关注建筑理论与方法、数字城市设计"
-        type: text
-      - name: text_010
-        label: "文字：主持国家自然科学基金青年等多项基金项目，2018年获江苏省“双创博士”。参与本科二年级建筑"
-        type: text
-      - name: image_000
-        label: "图片：黄旭升肖像"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：黄旭升肖像"
-        type: string
-      - name: text_011
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_006
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_012
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_013
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_014
-        label: "文字：南京，中国"
-        type: text
-  - name: publications
-    label: "文章"
-    type: file
-    path: content/publications.json
-    format: json
-    fields:
-          - { name: text_060, label: "Spatial Informality, Urban Regularization, and Social Resistance: Tianqiao as a Public Space for the Poor, 1911–1937", type: text }
-      - { name: text_061, label: 出版信息, type: text }
-      - { name: text_062, label: "The Transfer of Foreign Modernity in Beijing: The New Urban Space in the Legation Quarter, 1900–1928", type: text }
-      - { name: text_063, label: 出版信息, type: text }
-      - { name: text_064, label: "Space, State, and Crowds: Urban Squares on Beijing’s Central Axis in the 1910s", type: text }
-      - { name: text_065, label: 出版信息, type: text }
-      - { name: text_066, label: "Between a Government Project and a Commercial Space for Ordinary Citizens: Dongan Market, 1903–1937", type: text }
-      - { name: text_067, label: 出版信息, type: text }
-      - { name: text_068, label: "一种设计方法", type: text }
-      - { name: text_069, label: 出版信息, type: text }
-      - { name: link_060, label: "Spatial Informality, Urban Regularization, and Social Resistance: Tianqiao as a Public Space for the Poor, 1911–1937：论文链接", type: text }
-      - { name: link_062, label: "The Transfer of Foreign Modernity in Beijing: The New Urban Space in the Legation Quarter, 1900–1928：论文链接", type: text }
-      - { name: link_064, label: "Space, State, and Crowds: Urban Squares on Beijing’s Central Axis in the 1910s：论文链接", type: text }
-      - { name: image_064, label: "Space, State, and Crowds: Urban Squares on Beijing’s Central Axis in the 1910s：论文首页", type: image }
-      - { name: alt_064, label: "Space, State, and Crowds: Urban Squares on Beijing’s Central Axis in the 1910s：论文首页", type: text }
-      - { name: image_062, label: "The Transfer of Foreign Modernity in Beijing: The New Urban Space in the Legation Quarter, 1900–1928：论文首页", type: image }
-      - { name: alt_062, label: "The Transfer of Foreign Modernity in Beijing: The New Urban Space in the Legation Quarter, 1900–1928：论文首页", type: text }
-      - { name: image_066, label: "Between a Government Project and a Commercial Space for Ordinary Citizens: Dongan Market, 1903–1937：书籍封面", type: image }
-      - { name: alt_066, label: "Between a Government Project and a Commercial Space for Ordinary Citizens: Dongan Market, 1903–1937：书籍封面", type: text }
-      - { name: image_030, label: "从城市到建筑——分解与整合的建筑设计教学探讨：论文首页", type: image }
-      - { name: alt_030, label: "从城市到建筑——分解与整合的建筑设计教学探讨：论文首页", type: text }
-      - { name: image_016, label: "知识架构与设计创新——东南大学二年级建筑设计基础课程探讨：论文首页", type: image }
-      - { name: alt_016, label: "知识架构与设计创新——东南大学二年级建筑设计基础课程探讨：论文首页", type: text }
-      - { name: image_024, label: "表皮的自主性——理论探索与教学训练：论文首页", type: image }
-      - { name: alt_024, label: "表皮的自主性——理论探索与教学训练：论文首页", type: text }
-      - { name: image_019, label: "“建筑计划”——理论探索与教学训练：论文首页", type: image }
-      - { name: alt_019, label: "“建筑计划”——理论探索与教学训练：论文首页", type: text }
-      - { name: image_027, label: "苏黎世联邦理工学院模式：建构以设计为中心的师资结构：论文首页", type: image }
-      - { name: alt_027, label: "苏黎世联邦理工学院模式：建构以设计为中心的师资结构：论文首页", type: text }
-      - { name: image_033, label: "城市建筑：东南大学二年级基础教学与设计方法探讨：封面", type: image }
-      - { name: alt_033, label: "城市建筑：东南大学二年级基础教学与设计方法探讨：图片说明", type: text }
-      - { name: image_040, label: "“好”小区“好房子”视角下的国际高品质住房建设实践经验及启示：封面", type: image }
-      - { name: alt_040, label: "“好”小区“好房子”视角下的国际高品质住房建设实践经验及启示：图片说明", type: text }
-      - { name: image_036, label: "基础知识的分解传递——东南大学二年级建筑设计教学试验探索：封面", type: image }
-      - { name: alt_036, label: "基础知识的分解传递——东南大学二年级建筑设计教学试验探索：图片说明", type: text }
-      - { name: image_022, label: "建造实践与设计教学——对2018同济国际建造节东南大学获奖作品的思考：封面", type: image }
-      - { name: alt_022, label: "建造实践与设计教学——对2018同济国际建造节东南大学获奖作品的思考：图片说明", type: text }
-      - { name: image_010, label: "建筑教育的价值、方法和组织：迪特玛·埃伯勒访谈：封面", type: image }
-      - { name: alt_010, label: "建筑教育的价值、方法和组织：迪特玛·埃伯勒访谈：图片说明", type: text }
-      - { name: image_013, label: "建筑结构——理论探索与教学训练：封面", type: image }
-      - { name: alt_013, label: "建筑结构——理论探索与教学训练：图片说明", type: text }
-      - { name: image_045, label: "教育建筑的空间组织——以瑞士3所紧凑型学校为例：封面", type: image }
-      - { name: alt_045, label: "教育建筑的空间组织——以瑞士3所紧凑型学校为例：图片说明", type: text }
-      - { name: image_042, label: "迈向理想的现实主义——鲍姆施拉格-埃伯勒建筑事务所的住宅设计：封面", type: image }
-      - { name: alt_042, label: "迈向理想的现实主义——鲍姆施拉格-埃伯勒建筑事务所的住宅设计：图片说明", type: text }
-      - { name: image_068, label: "一种设计方法：封面", type: image }
-      - { name: alt_068, label: "一种设计方法：图片说明", type: text }
-      - { name: image_060, label: "天桥研究：期刊封面", type: image }
-      - { name: alt_060, label: "天桥研究：封面说明", type: text }
-      - { name: link_066, label: "东安市场章节链接", type: text }
-      - { name: link_068, label: "一种设计方法链接", type: text }
+    label: text_000 · 商业空间 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 商业空间
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+  - name: text_017
+    label: 'text_017 · '
+    type: text
+- name: contact
+  label: 中文 · contact
+  type: file
+  path: content/contact.json
+  format: json
+  fields:
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_006
+    label: link_006 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: link_007
+    label: link_007 · https://arch.seu.edu.cn/hxs/main.psp
+    type: string
+  - name: link_008
+    label: link_008 · mailto:huang_xusheng@seu.edu.cn
+    type: string
   - name: text_000
-        label: "文字：文章｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：文章"
-        type: text
-      - name: text_008
-        label: "文字：Publications"
-        type: text
-      - name: text_009
-        label: "文字：教学"
-        type: text
-      - name: link_006
-        label: "链接：client/paper/40a02c4ce38243c91d6512e0eb31aa0c"
-        type: string
-      - name: text_010
-        label: "文字：建筑教育的价值、方法和组织：迪特玛·埃伯勒访谈"
-        type: text
-      - name: text_011
-        label: "文字：黄旭升、迪特玛·埃伯勒｜《建筑师》2026（02）"
-        type: text
-      - name: link_007
-        label: "链接：client/paper/40a02c4ce38243c91d6512e0eb31aa0c"
-        type: string
-      - name: text_012
-        label: "文字：查看论文"
-        type: text
-      - name: link_008
-        label: "链接：JdJfnOlaM6XQ==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_013
-        label: "文字：建筑结构——理论探索与教学训练"
-        type: text
-      - name: text_014
-        label: "文字：黄旭升｜《新建筑》2025（06）"
-        type: text
-      - name: link_009
-        label: "链接：JdJfnOlaM6XQ==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_015
-        label: "文字：查看论文"
-        type: text
-      - name: link_010
-        label: "链接：itF_6E7HKxUg==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_016
-        label: "文字：知识架构与设计创新——东南大学建筑学二年级设计教学探讨"
-        type: text
-      - name: text_017
-        label: "文字：黄旭升｜《建筑学报》2024（03）"
-        type: text
-      - name: link_011
-        label: "链接：itF_6E7HKxUg==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_018
-        label: "文字：查看论文"
-        type: text
-      - name: link_012
-        label: "链接：gr0rjz6AXrbQ==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_019
-        label: "文字：“建筑计划”——理论探索与教学训练"
-        type: text
-      - name: text_020
-        label: "文字：黄旭升｜《新建筑》2022（05）"
-        type: text
-      - name: link_013
-        label: "链接：gr0rjz6AXrbQ==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_021
-        label: "文字：查看论文"
-        type: text
-      - name: text_022
-        label: "文字：建造实践与设计教学——对2018同济国际建造节东南大学获奖作品的思考"
-        type: text
-      - name: text_023
-        label: "文字：黄旭升｜《室内设计与装修》2021（11）"
-        type: text
-      - name: link_014
-        label: "链接：RIv9E2gUwQEw==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_024
-        label: "文字：表皮的自主性——理论探索与教学训练"
-        type: text
-      - name: text_025
-        label: "文字：黄旭升｜《新建筑》2021（05）"
-        type: text
-      - name: link_015
-        label: "链接：RIv9E2gUwQEw==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_026
-        label: "文字：查看论文"
-        type: text
-      - name: link_016
-        label: "链接：8YOWjfXWX9_w==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_027
-        label: "文字：苏黎世联邦理工学院模式：建构以设计为中心的师资结构"
-        type: text
-      - name: text_028
-        label: "文字：迪特玛·埃伯勒、黄旭升｜《建筑学报》2021（04）"
-        type: text
-      - name: link_017
-        label: "链接：8YOWjfXWX9_w==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_029
-        label: "文字：查看论文"
-        type: text
-      - name: link_018
-        label: "链接：30UG0aZgwBUA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_030
-        label: "文字：从城市到建筑——分解与整合的建筑设计教学探讨"
-        type: text
-      - name: text_031
-        label: "文字：黄旭升、朱渊、郭菂｜《建筑学报》2021（03）"
-        type: text
-      - name: link_019
-        label: "链接：30UG0aZgwBUA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_032
-        label: "文字：查看论文"
-        type: text
-      - name: link_020
-        label: "链接：wqXBDk79P2Xg==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_033
-        label: "文字：城市建筑：东南大学二年级基础教学与设计方法探讨"
-        type: text
-      - name: text_034
-        label: "文字：黄旭升｜2022中国高等学校建筑教育学术研讨会暨全国高校建筑学院长系主任大会，2023"
-        type: text
-      - name: link_021
-        label: "链接：wqXBDk79P2Xg==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_035
-        label: "文字：查看论文"
-        type: text
-      - name: text_036
-        label: "文字：基础知识的分解传递——东南大学二年级建筑设计教学试验探索"
-        type: text
-      - name: text_037
-        label: "文字：朱渊、黄旭升、郭菂｜2020—2021全国高等学校建筑教育学术研讨会暨院长系主任大会，20"
-        type: text
-      - name: text_038
-        label: "文字：城市空间历史与遗产"
-        type: text
-      - name: text_039
-        label: "文字：包括城市与建筑空间、建筑案例和历史遗产相关研究。"
-        type: text
-      - name: text_040
-        label: "文字：“好”小区“好房子”视角下的国际高品质住房建设实践经验及启示"
-        type: text
-      - name: text_041
-        label: "文字：陈俊海、鲍莉、黄旭升、郭菂、王翰乾｜《中外建筑》2026（06）"
-        type: text
-      - name: link_022
-        label: "链接：yH5H2WXF5UnA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_042
-        label: "文字：迈向理想的现实主义——鲍姆施拉格-埃伯勒建筑事务所的住宅设计"
-        type: text
-      - name: text_043
-        label: "文字：黄旭升｜《建筑技艺（中英文）》2024（07）"
-        type: text
-      - name: link_023
-        label: "链接：yH5H2WXF5UnA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_044
-        label: "文字：查看论文"
-        type: text
-      - name: link_024
-        label: "链接：12emXIMljyOA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_045
-        label: "文字：教育建筑的空间组织——以瑞士3所紧凑型学校为例"
-        type: text
-      - name: text_046
-        label: "文字：黄旭升｜《室内设计与装修》2021（07）"
-        type: text
-      - name: link_025
-        label: "链接：12emXIMljyOA==&uniplatform=NZKPT&language=CHS"
-        type: string
-      - name: text_047
-        label: "文字：查看论文"
-        type: text
-      - name: text_048
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_026
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_049
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_050
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_051
-        label: "文字：南京，中国"
-        type: text
-      - name: link_027
-        label: 论文链接：建造实践与设计教学
-        type: string
-      - name: link_028
-        label: 论文链接：基础知识的分解传递
-        type: string
-      - name: link_029
-        label: 论文链接：国际高品质住房建设实践
-        type: string
-  - name: projects
-    label: 研究
-    type: file
-    path: content/projects.json
-    format: json
-    fields:
-      - { name: text_000, label: "研究 | Urban Palimpsest Lab", type: text }
-      - { name: link_000, label: "index.html", type: string }
-      - { name: text_001, label: "Urban Palimpsest Lab", type: text }
-      - { name: link_001, label: "index.html", type: string }
-      - { name: text_002, label: "关于", type: text }
-      - { name: link_002, label: "publications.html", type: string }
-      - { name: text_003, label: "文章", type: text }
-      - { name: link_003, label: "projects.html", type: string }
-      - { name: text_004, label: "研究", type: text }
-      - { name: link_004, label: "teaching.html", type: string }
-      - { name: text_005, label: "教学", type: text }
-      - { name: link_005, label: "contact.html", type: string }
-      - { name: text_006, label: "联系", type: text }
-      - { name: text_007, label: "研究", type: text }
-      - { name: text_008, label: "RESEARCH", type: text }
-      - { name: text_048, label: "Urban Palimpsest Lab", type: text }
-      - { name: link_026, label: "mailto:huang_xusheng@seu.edu.cn", type: string }
-      - { name: text_049, label: "huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_050, label: "东南大学建筑学院", type: text }
-      - { name: text_051, label: "南京，中国", type: text }
-      - { name: text_010, label: "南京公共空间的类型和形态", type: text }
-      - { name: link_010, label: "pdf/types-forms.pdf", type: string }
-      - { name: image_000, label: "media/research-types-forms.jpg", type: image }
-      - { name: alt_000, label: "南京公共空间的类型和形态", type: string }
-      - { name: text_011, label: "南京公共空间元素：街道", type: text }
-      - { name: link_011, label: "pdf/streets.pdf", type: string }
-      - { name: image_001, label: "media/research-streets.jpg", type: image }
-      - { name: alt_001, label: "南京公共空间元素：街道", type: string }
-      - { name: text_012, label: "南京公共空间元素：广场", type: text }
-      - { name: link_012, label: "pdf/squares.pdf", type: string }
-      - { name: image_002, label: "media/research-squares.jpg", type: image }
-      - { name: alt_002, label: "南京公共空间元素：广场", type: string }
+    label: text_000 · 联系 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 联系 Contact
+    type: text
+  - name: text_009
+    label: text_009 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_010
+    label: text_010 · 东南大学建筑学院建筑系
+    type: text
+  - name: text_011
+    label: text_011 · 南京，中国
+    type: text
+  - name: text_012
+    label: text_012 · 东南大学教师主页
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: index
+  label: 中文 · index
+  type: file
+  path: content/index.json
+  format: json
+  fields:
+  - name: alt_013
+    label: alt_013 · 阿基米德重写本和上海图书馆藏宋刻元公文纸印本
+    type: text
+  - name: image_010
+    label: image_010 · media/home/nanjing-map.png
+    type: image
+  - name: image_013
+    label: image_013 · media/home/palimpsest-combined.png
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_006
+    label: link_006 · mailto:huang_xusheng@seu.edu.cn
+    type: string
   - name: text_000
-        label: "文字：Urban Palimpsest Lab｜研究预览"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：首页"
-        type: text
-      - name: link_002
-        label: "链接：index.html"
-        type: string
-      - name: text_003
-        label: "文字：关于"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：publications.html"
-        type: string
-      - name: text_005
-        label: "文字：文章"
-        type: text
-      - name: link_005
-        label: "链接：teaching.html"
-        type: string
-      - name: text_006
-        label: "文字：教学"
-        type: text
-      - name: link_006
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_007
-        label: "文字：联系"
-        type: text
-      - name: text_008
-        label: "文字：←"
-        type: text
-      - name: text_009
-        label: "文字：查看项目详情 →"
-        type: text
-      - name: text_010
-        label: "文字：→"
-        type: text
-      - name: text_011
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_007
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_012
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_013
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_014
-        label: "文字：南京，中国"
-        type: text
-      - name: slide_0_title
-        label: "项目 1：标题"
-        type: string
-      - name: slide_0_desc
-        label: "项目 1：简介"
-        type: text
-      - name: slide_0_image
-        label: "项目 1：图片"
-        type: image
-      - name: slide_0_link
-        label: "项目 1：PDF 链接"
-        type: string
-      - name: slide_1_title
-        label: "项目 2：标题"
-        type: string
-      - name: slide_1_desc
-        label: "项目 2：简介"
-        type: text
-      - name: slide_1_image
-        label: "项目 2：图片"
-        type: image
-      - name: slide_1_link
-        label: "项目 2：PDF 链接"
-        type: string
-      - name: slide_2_title
-        label: "项目 3：标题"
-        type: string
-      - name: slide_2_desc
-        label: "项目 3：简介"
-        type: text
-      - name: slide_2_image
-        label: "项目 3：图片"
-        type: image
-      - name: slide_2_link
-        label: "项目 3：PDF 链接"
-        type: string
-      - name: slide_3_title
-        label: "项目 4：标题"
-        type: string
-      - name: slide_3_desc
-        label: "项目 4：简介"
-        type: text
-      - name: slide_3_image
-        label: "项目 4：图片"
-        type: image
-      - name: slide_3_link
-        label: "项目 4：PDF 链接"
-        type: string
-  - name: teaching
-    label: "教学"
-    type: file
-    path: content/teaching.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: image_000
-        label: "图片：场所 Place"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：场所 Place"
-        type: string
-      - name: text_007
-        label: "文字：场所 Place"
-        type: text
-      - name: link_006
-        label: "链接：studio-place.html"
-        type: string
-      - name: text_008
-        label: "文字：查看学生作品"
-        type: text
-      - name: image_001
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: text_009
-        label: "文字：结构 Structure"
-        type: text
-      - name: link_007
-        label: "链接：studio-structure.html"
-        type: string
-      - name: text_010
-        label: "文字：查看学生作品"
-        type: text
-      - name: image_002
-        label: "图片：表皮 Envelope"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：表皮 Envelope"
-        type: string
-      - name: text_011
-        label: "文字：表皮 Envelope"
-        type: text
-      - name: link_008
-        label: "链接：studio-envelope.html"
-        type: string
-      - name: text_012
-        label: "文字：查看学生作品"
-        type: text
-      - name: image_003
-        label: "图片：计划 Program"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：计划 Program"
-        type: string
-      - name: text_013
-        label: "文字：计划 Program"
-        type: text
-      - name: link_009
-        label: "链接：studio-program.html"
-        type: string
-      - name: text_014
-        label: "文字：查看学生作品"
-        type: text
-      - name: image_004
-        label: "图片：材料 Materiality"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：材料 Materiality"
-        type: string
-      - name: text_015
-        label: "文字：材料 Materiality"
-        type: text
-      - name: link_010
-        label: "链接：studio-materiality.html"
-        type: string
-      - name: text_016
-        label: "文字：查看学生作品"
-        type: text
-      - name: image_005
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_005
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: text_017
-        label: "文字：综合设计 Project"
-        type: text
-      - name: link_011
-        label: "链接：studio-project.html"
-        type: string
-      - name: text_018
-        label: "文字：查看学生作品"
-        type: text
-      - name: text_019
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_012
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_020
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_021
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_022
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_place
-    label: "教学：场所"
-    type: file
-    path: content/studio-place.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：01 场所 Place"
-        type: text
-      - name: text_008
-        label: "文字：从场地观察开始，结合南京老城区街巷、河岸、建筑肌理与公共空间，形成场地模型、图底分析和初步"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-29.jpg"
-        type: string
-      - name: image_000
-        label: "图片：场所 Place"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：场所 Place"
-        type: string
-      - name: text_009
-        label: "文字：学生：朱佳真"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-30.jpg"
-        type: string
-      - name: image_001
-        label: "图片：场所 Place"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：场所 Place"
-        type: string
-      - name: text_010
-        label: "文字：学生：李翔宇"
-        type: text
-      - name: link_008
-        label: "链接：media/2026/11/studio-page-31.jpg"
-        type: string
-      - name: image_002
-        label: "图片：场所 Place"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：场所 Place"
-        type: string
-      - name: text_011
-        label: "文字：学生：李锶涵"
-        type: text
-      - name: link_009
-        label: "链接：media/2026/11/place-li-sihan-01.jpg"
-        type: string
-      - name: image_003
-        label: "图片：李锶涵学生作业"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：李锶涵学生作业"
-        type: string
-      - name: text_012
-        label: "文字：学生：赵峻柯"
-        type: text
-      - name: link_010
-        label: "链接：media/2026/11/place-zhao-junke-01.jpg"
-        type: string
-      - name: image_004
-        label: "图片：赵峻柯学生作业"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：赵峻柯学生作业"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_011
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_structure
-    label: "教学：结构"
-    type: file
-    path: content/studio-structure.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：02 结构 Structure"
-        type: text
-      - name: text_008
-        label: "文字：在前一阶段的场所设计基础上，研究建筑结构体系。作品以南京老门西高密度历史街区为背景，展示木"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-32.jpg"
-        type: string
-      - name: image_000
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: text_009
-        label: "文字：学生：鲁瑞琪"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-33.jpg"
-        type: string
-      - name: image_001
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: link_008
-        label: "链接：media/2026/11/studio-page-34.jpg"
-        type: string
-      - name: image_002
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: text_010
-        label: "文字：学生：董雨霏"
-        type: text
-      - name: link_009
-        label: "链接：media/2026/11/studio-page-35.jpg"
-        type: string
-      - name: image_003
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: link_010
-        label: "链接：media/2026/11/studio-page-36.jpg"
-        type: string
-      - name: image_004
-        label: "图片：结构 Structure"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：结构 Structure"
-        type: string
-      - name: text_011
-        label: "文字：学生：王雨潇"
-        type: text
-      - name: link_011
-        label: "链接：media/2026/11/structure-wang-yuxiao-01.jpg"
-        type: string
-      - name: image_005
-        label: "图片：王雨潇学生作业"
-        type: image
-      - name: alt_005
-        label: "图片替代说明：王雨潇学生作业"
-        type: string
-      - name: text_012
-        label: "文字：学生：赵峻柯"
-        type: text
-      - name: link_012
-        label: "链接：media/2026/11/structure-zhao-junke-01.jpg"
-        type: string
-      - name: image_006
-        label: "图片：赵峻柯学生作业"
-        type: image
-      - name: alt_006
-        label: "图片替代说明：赵峻柯学生作业"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_013
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_envelope
-    label: "教学：表皮"
-    type: file
-    path: content/studio-envelope.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：03 表皮 Envelope"
-        type: text
-      - name: text_008
-        label: "文字：围绕建筑外立面与空间边界，研究河岸景观、相邻历史建筑、柱网节奏、开窗和阳台的关系，并通过效"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-37.jpg"
-        type: string
-      - name: image_000
-        label: "图片：表皮 Envelope"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：表皮 Envelope"
-        type: string
-      - name: text_009
-        label: "文字：学生：毛敬言"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-38.jpg"
-        type: string
-      - name: image_001
-        label: "图片：表皮 Envelope"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：表皮 Envelope"
-        type: string
-      - name: text_010
-        label: "文字：学生：徐友璐"
-        type: text
-      - name: link_008
-        label: "链接：media/2026/11/studio-page-39.jpg"
-        type: string
-      - name: image_002
-        label: "图片：表皮 Envelope"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：表皮 Envelope"
-        type: string
-      - name: text_011
-        label: "文字：学生：赵峻柯"
-        type: text
-      - name: link_009
-        label: "链接：media/2026/11/b19-e8b5b5e5b3bbe69faf.jpg"
-        type: string
-      - name: image_003
-        label: "图片：赵峻柯表皮设计作品"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：赵峻柯表皮设计作品"
-        type: string
-      - name: text_012
-        label: "文字：学生：卞翔宇"
-        type: text
-      - name: link_010
-        label: "链接：media/2026/11/c20-e58d9ee7bf94e5ae87.jpg"
-        type: string
-      - name: image_004
-        label: "图片：卞翔宇表皮设计作品"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：卞翔宇表皮设计作品"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_011
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_program
-    label: "教学：功能"
-    type: file
-    path: content/studio-program.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：04 计划 Program"
-        type: text
-      - name: text_008
-        label: "文字：以功能组织和面积分配为重点，运用楼层平面、剖面、体量模型与面积表讨论不同使用需求和空间序列"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-40.jpg"
-        type: string
-      - name: image_000
-        label: "图片：计划 Program"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：计划 Program"
-        type: string
-      - name: text_009
-        label: "文字：学生：姜雨"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-41.jpg"
-        type: string
-      - name: image_001
-        label: "图片：计划 Program"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：计划 Program"
-        type: string
-      - name: text_010
-        label: "文字：学生：毛敬言"
-        type: text
-      - name: link_008
-        label: "链接：media/2026/11/studio-page-42.jpg"
-        type: string
-      - name: image_002
-        label: "图片：计划 Program"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：计划 Program"
-        type: string
-      - name: text_011
-        label: "文字：学生：Zhu Jiazhen"
-        type: text
-      - name: link_009
-        label: "链接：media/2026/11/program-zhu-jiazhen-01.jpg"
-        type: string
-      - name: image_003
-        label: "图片：Zhu Jiazhen学生作业"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：Zhu Jiazhen学生作业"
-        type: string
-      - name: link_010
-        label: "链接：media/2026/11/program-zhu-jiazhen-02.jpg"
-        type: string
-      - name: image_004
-        label: "图片：Zhu Jiazhen学生作业"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：Zhu Jiazhen学生作业"
-        type: string
-      - name: text_012
-        label: "文字：学生：王雨潇"
-        type: text
-      - name: link_011
-        label: "链接：media/2026/11/program-wang-yuxiao-01.jpg"
-        type: string
-      - name: image_005
-        label: "图片：王雨潇学生作业"
-        type: image
-      - name: alt_005
-        label: "图片替代说明：王雨潇学生作业"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_012
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_materiality
-    label: "教学：材料"
-    type: file
-    path: content/studio-materiality.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：05 材料 Materiality"
-        type: text
-      - name: text_008
-        label: "文字：比较砂浆、木材、瓦、混凝土和砖等材料的质感与光线表现，研究室内氛围、结构表达和使用空间之间"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-43.jpg"
-        type: string
-      - name: image_000
-        label: "图片：材料 Materiality"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：材料 Materiality"
-        type: string
-      - name: text_009
-        label: "文字：学生：郭音音"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-44.jpg"
-        type: string
-      - name: image_001
-        label: "图片：材料 Materiality"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：材料 Materiality"
-        type: string
-      - name: link_008
-        label: "链接：media/2026/11/materiality-guo-yinyin-02.jpg"
-        type: string
-      - name: image_002
-        label: "图片：郭音音材料作业第二页"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：郭音音材料作业第二页"
-        type: string
-      - name: text_010
-        label: "文字：学生：吉天宇"
-        type: text
-      - name: link_009
-        label: "链接：media/2026/11/studio-page-45.jpg"
-        type: string
-      - name: image_003
-        label: "图片：材料 Materiality"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：材料 Materiality"
-        type: string
-      - name: link_010
-        label: "链接：media/2026/11/studio-page-46.jpg"
-        type: string
-      - name: image_004
-        label: "图片：材料 Materiality"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：材料 Materiality"
-        type: string
-      - name: text_011
-        label: "文字：学生：王赫筠"
-        type: text
-      - name: link_011
-        label: "链接：media/2026/11/materiality-wang-heyun-01.jpg"
-        type: string
-      - name: image_005
-        label: "图片：王赫筠学生作业"
-        type: image
-      - name: alt_005
-        label: "图片替代说明：王赫筠学生作业"
-        type: string
-      - name: link_012
-        label: "链接：media/2026/11/materiality-wang-heyun-02.jpg"
-        type: string
-      - name: image_006
-        label: "图片：王赫筠学生作业"
-        type: image
-      - name: alt_006
-        label: "图片替代说明：王赫筠学生作业"
-        type: string
-      - name: text_012
-        label: "文字：学生：罗远烽"
-        type: text
-      - name: link_013
-        label: "链接：media/2026/11/materiality-luo-yuanfeng-01.jpg"
-        type: string
-      - name: image_007
-        label: "图片：罗远烽学生作业"
-        type: image
-      - name: alt_007
-        label: "图片替代说明：罗远烽学生作业"
-        type: string
-      - name: link_014
-        label: "链接：media/2026/11/materiality-luo-yuanfeng-02.jpg"
-        type: string
-      - name: image_008
-        label: "图片：罗远烽学生作业"
-        type: image
-      - name: alt_008
-        label: "图片替代说明：罗远烽学生作业"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_015
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-  - name: studio_project
-    label: "教学：综合设计"
-    type: file
-    path: content/studio-project.json
-    format: json
-    fields:
-      - name: text_000
-        label: "文字：教学作品｜Urban Palimpsest Lab"
-        type: text
-      - name: link_000
-        label: "链接：index.html"
-        type: string
-      - name: text_001
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_001
-        label: "链接：index.html"
-        type: string
-      - name: text_002
-        label: "文字：关于"
-        type: text
-      - name: link_002
-        label: "链接：publications.html"
-        type: string
-      - name: text_003
-        label: "文字：文章"
-        type: text
-      - name: link_003
-        label: "链接：projects.html"
-        type: string
-      - name: text_004
-        label: "文字：研究"
-        type: text
-      - name: link_004
-        label: "链接：teaching.html"
-        type: string
-      - name: text_005
-        label: "文字：教学"
-        type: text
-      - name: link_005
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_006
-        label: "文字：联系"
-        type: text
-      - name: text_007
-        label: "文字：06 综合设计 Project"
-        type: text
-      - name: text_008
-        label: "文字：综合前述场所、结构、表皮、功能与材料研究，形成完整的建筑设计表达。作品包括南京河岸社区方案"
-        type: text
-      - name: link_006
-        label: "链接：media/2026/11/studio-page-47.jpg"
-        type: string
-      - name: image_000
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_000
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: text_009
-        label: "文字：学生：Ding Xin"
-        type: text
-      - name: link_007
-        label: "链接：media/2026/11/studio-page-48.jpg"
-        type: string
-      - name: image_001
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_001
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: link_008
-        label: "链接：media/2026/11/studio-page-49.jpg"
-        type: string
-      - name: image_002
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_002
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: link_009
-        label: "链接：media/2026/11/studio-page-50.jpg"
-        type: string
-      - name: image_003
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_003
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: text_010
-        label: "文字：学生：Zhang Junyi"
-        type: text
-      - name: link_010
-        label: "链接：media/2026/11/studio-page-51.jpg"
-        type: string
-      - name: image_004
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_004
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: link_011
-        label: "链接：media/2026/11/studio-page-52.jpg"
-        type: string
-      - name: image_005
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_005
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: link_012
-        label: "链接：media/2026/11/studio-page-53.jpg"
-        type: string
-      - name: image_006
-        label: "图片：综合设计 Project"
-        type: image
-      - name: alt_006
-        label: "图片替代说明：综合设计 Project"
-        type: string
-      - name: text_011
-        label: "文字：学生：卞翔宇"
-        type: text
-      - name: link_013
-        label: "链接：media/2026/11/project-bian-xiangyu-01.jpg"
-        type: string
-      - name: image_007
-        label: "图片：卞翔宇学生作业"
-        type: image
-      - name: alt_007
-        label: "图片替代说明：卞翔宇学生作业"
-        type: string
-      - name: link_014
-        label: "链接：media/2026/11/project-bian-xiangyu-02.jpg"
-        type: string
-      - name: image_008
-        label: "图片：卞翔宇学生作业"
-        type: image
-      - name: alt_008
-        label: "图片替代说明：卞翔宇学生作业"
-        type: string
-      - name: link_015
-        label: "链接：media/2026/11/project-bian-xiangyu-03.jpg"
-        type: string
-      - name: image_009
-        label: "图片：卞翔宇学生作业"
-        type: image
-      - name: alt_009
-        label: "图片替代说明：卞翔宇学生作业"
-        type: string
-      - name: text_012
-        label: "文字：学生：Zhang Xujia"
-        type: text
-      - name: link_016
-        label: "链接：media/2026/11/project-zhang-xujia-01.jpg"
-        type: string
-      - name: image_010
-        label: "图片：Zhang Xujia学生作业"
-        type: image
-      - name: alt_010
-        label: "图片替代说明：Zhang Xujia学生作业"
-        type: string
-      - name: link_017
-        label: "链接：media/2026/11/project-zhang-xujia-02.jpg"
-        type: string
-      - name: image_011
-        label: "图片：Zhang Xujia学生作业"
-        type: image
-      - name: alt_011
-        label: "图片替代说明：Zhang Xujia学生作业"
-        type: string
-      - name: text_013
-        label: "文字：Urban Palimpsest Lab"
-        type: text
-      - name: link_018
-        label: "链接：mailto:huang_xusheng@seu.edu.cn"
-        type: string
-      - name: text_014
-        label: "文字：huang_xusheng@seu.edu.cn"
-        type: text
-      - name: text_015
-        label: "文字：东南大学建筑学院"
-        type: text
-      - name: text_016
-        label: "文字：南京，中国"
-        type: text
-
-  - name: team
-    label: 团队
-    type: file
-    path: content/team.json
-    format: json
-    fields:
-      - { name: text_000, label: "团队 | Urban Palimpsest Lab", type: text }
-      - { name: text_001, label: "Urban Palimpsest Lab", type: text }
-      - { name: text_002, label: "团队", type: text }
-      - { name: text_003, label: "文章", type: text }
-      - { name: text_004, label: "研究", type: text }
-      - { name: text_005, label: "教学", type: text }
-      - { name: text_006, label: "联系", type: text }
-      - { name: text_007, label: "黄旭升", type: text }
-      - { name: text_008, label: "黄旭升，东南大学建筑系副教授，东南大学建筑学硕士，苏黎世联邦理工学院（", type: text }
-      - { name: text_009, label: "研究方向为建筑设计与理论、城市设计与理论、建筑设计教学法，主持国家自然", type: text }
-      - { name: text_010, label: "与苏黎世瑞士联邦理工学院荣休教授迪特玛·埃伯勒（Dietmar Ebe", type: text }
-      - { name: image_000, label: "media/2026/11/codex-clipboard-02bd5", type: image }
-      - { name: alt_000, label: "黄旭升肖像", type: text }
-      - { name: text_011, label: "Urban Palimpsest Lab", type: text }
-      - { name: link_006, label: "mailto:huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_012, label: "huang_xusheng@seu.edu.cn", type: text }
-      - { name: text_013, label: "东南大学建筑学院", type: text }
-      - { name: text_014, label: "南京，中国", type: text }
-
-      - { name: text_020, label: "奖项标题", type: text }
-      - { name: text_021, label: "奖项1年份", type: text }
-      - { name: text_022, label: "奖项1名称", type: text }
-      - { name: text_023, label: "奖项2年份", type: text }
-      - { name: text_024, label: "奖项2名称", type: text }
-      - { name: text_025, label: "奖项3年份", type: text }
-      - { name: text_026, label: "奖项3名称", type: text }
-      - { name: text_027, label: "奖项4年份", type: text }
-      - { name: text_028, label: "奖项4名称", type: text }
-      - { name: text_029, label: "奖项5年份", type: text }
-      - { name: text_030, label: "奖项5名称", type: text }
-      - { name: text_031, label: "奖项6年份", type: text }
-      - { name: text_032, label: "奖项6名称", type: text }
-      - { name: text_033, label: "奖项7年份", type: text }
-      - { name: text_034, label: "奖项7名称", type: text }
-      - { name: text_035, label: "奖项8年份", type: text }
-      - { name: text_036, label: "奖项8名称", type: text }
-      - { name: text_040, label: "研究生栏目标题", type: text }
-      - { name: link_010, label: "周燕邮箱链接", type: text }
-      - { name: text_050, label: "周燕姓名", type: text }
-      - { name: text_051, label: "周燕研究方向", type: text }
-      - { name: text_052, label: "周燕邮箱", type: text }
-      - { name: image_010, label: "周燕照片", type: image }
-      - { name: alt_010, label: "周燕照片说明", type: text }
-      - { name: link_011, label: "卞翔宇邮箱链接", type: text }
-      - { name: text_053, label: "卞翔宇姓名", type: text }
-      - { name: text_054, label: "卞翔宇研究方向", type: text }
-      - { name: text_055, label: "卞翔宇邮箱", type: text }
-      - { name: image_011, label: "卞翔宇照片", type: image }
-      - { name: alt_011, label: "卞翔宇照片说明", type: text }
-      - { name: link_012, label: "俞嘉敏邮箱链接", type: text }
-      - { name: text_056, label: "俞嘉敏姓名", type: text }
-      - { name: text_057, label: "俞嘉敏研究方向", type: text }
-      - { name: text_058, label: "俞嘉敏邮箱", type: text }
-      - { name: image_012, label: "俞嘉敏照片", type: image }
-      - { name: alt_012, label: "俞嘉敏照片说明", type: text }
-      - { name: text_059, label: "桂琦姓名", type: text }
-      - { name: text_060, label: "桂琦研究方向", type: text }
-      - { name: text_061, label: "桂琦邮箱", type: text }
-      - { name: image_013, label: "桂琦照片", type: image }
-      - { name: alt_013, label: "桂琦照片说明", type: text }
-      - { name: text_062, label: "邹金铭姓名", type: text }
-      - { name: text_063, label: "邹金铭研究方向", type: text }
-      - { name: text_064, label: "邹金铭邮箱", type: text }
-      - { name: image_014, label: "邹金铭照片", type: image }
-      - { name: alt_014, label: "邹金铭照片说明", type: text }
-  - name: commercial
-    label: 商业空间
-    type: file
-    path: content/commercial.json
-    format: json
-    fields:
-      - { name: text_007, label: 页面标题, type: string }
-      - { name: text_017, label: 内容, type: text }
-
-  - name: research-types-forms
-    label: 南京公共空间的类型和形态
-    type: file
-    path: content/research-types-forms.json
-    format: json
-    fields:
-      - { name: text_007, label: 标题, type: string }
-      - { name: text_008, label: 项目说明, type: text }
-      - { name: image_000, label: 第1张图, type: image }
-      - { name: alt_000, label: 第1张图说明, type: string }
-      - { name: image_001, label: 第2张图, type: image }
-      - { name: alt_001, label: 第2张图说明, type: string }
-      - { name: image_002, label: 第3张图, type: image }
-      - { name: alt_002, label: 第3张图说明, type: string }
-      - { name: image_003, label: 第4张图, type: image }
-      - { name: alt_003, label: 第4张图说明, type: string }
-      - { name: image_004, label: 第5张图, type: image }
-      - { name: alt_004, label: 第5张图说明, type: string }
-      - { name: image_005, label: 第6张图, type: image }
-      - { name: alt_005, label: 第6张图说明, type: string }
-      - { name: image_006, label: 第7张图, type: image }
-      - { name: alt_006, label: 第7张图说明, type: string }
-      - { name: image_007, label: 第8张图, type: image }
-      - { name: alt_007, label: 第8张图说明, type: string }
-      - { name: image_008, label: 第9张图, type: image }
-      - { name: alt_008, label: 第9张图说明, type: string }
-      - { name: image_009, label: 第10张图, type: image }
-      - { name: alt_009, label: 第10张图说明, type: string }
-      - { name: image_010, label: 第11张图, type: image }
-      - { name: alt_010, label: 第11张图说明, type: string }
-      - { name: image_011, label: 第12张图, type: image }
-      - { name: alt_011, label: 第12张图说明, type: string }
-      - { name: image_012, label: 第13张图, type: image }
-      - { name: alt_012, label: 第13张图说明, type: string }
-      - { name: image_013, label: 第14张图, type: image }
-      - { name: alt_013, label: 第14张图说明, type: string }
-      - { name: image_014, label: 第15张图, type: image }
-      - { name: alt_014, label: 第15张图说明, type: string }
-
-  - name: research-streets
-    label: 南京公共空间元素：街道
-    type: file
-    path: content/research-streets.json
-    format: json
-    fields:
-      - { name: text_007, label: 标题, type: string }
-      - { name: text_008, label: 项目说明, type: text }
-      - { name: image_000, label: 第1张图, type: image }
-      - { name: alt_000, label: 第1张图说明, type: string }
-      - { name: image_001, label: 第2张图, type: image }
-      - { name: alt_001, label: 第2张图说明, type: string }
-      - { name: image_002, label: 第3张图, type: image }
-      - { name: alt_002, label: 第3张图说明, type: string }
-
-  - name: research-squares
-    label: 南京公共空间元素：广场
-    type: file
-    path: content/research-squares.json
-    format: json
-    fields:
-      - { name: text_007, label: 标题, type: string }
-      - { name: text_008, label: 项目说明, type: text }
-      - { name: image_000, label: 第1张图, type: image }
-      - { name: alt_000, label: 第1张图说明, type: string }
-      - { name: image_001, label: 第2张图, type: image }
-      - { name: alt_001, label: 第2张图说明, type: string }
-      - { name: image_002, label: 第3张图, type: image }
-      - { name: alt_002, label: 第3张图说明, type: string }
+    label: text_000 · 首页 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 层城实验室
+    type: text
+  - name: text_008
+    label: text_008 · Urban Palimpsest Lab
+    type: text
+  - name: text_009
+    label: text_009 · 城市不是一天建成的。叠写本（palimpsest）原是古希腊罗马的用语，指一种反复使用的书写表面：刮去先前的字迹，羊皮纸便可再次书
+    type: text
+  - name: text_011
+    label: text_011 · Urban Palimpsest Lab
+    type: text
+  - name: text_012
+    label: text_012 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_013
+    label: text_013 · 东南大学建筑学院
+    type: text
+  - name: text_014
+    label: text_014 · 中国南京
+    type: text
+  - name: text_020
+    label: text_020 · 城市建筑
+    type: text
+  - name: text_021
+    label: text_021 · 建筑是城市的一部分，而非城市的孤立物。"从城市到建筑"的设计原则与方法，通过对场所、结构、表皮、计划、材料五个基本问题的重建，强调
+    type: text
+  - name: text_022
+    label: text_022 · 城市空间
+    type: text
+  - name: text_023
+    label: text_023 · 城市空间元素的类型与形态记录了城市发展的过程。借助图绘、数据与人工智能的分析，我们得以加深对城市的理解，重建城市的秩序，促进居民的
+    type: text
+  - name: text_024
+    label: text_024 · 城市历史
+    type: text
+  - name: text_025
+    label: text_025 · 认知城市的基础是城市的历史。一切城市史都是当代史：它既体现着我们今天对城市的态度，也保存着古代的生活智慧与东方的城市理想。
+    type: text
+  - name: text_026
+    label: text_026 · 城市更新
+    type: text
+  - name: text_027
+    label: text_027 · 城市的发展史总是激进的快速建设与缓慢的更新相交替。城市不可能永远处于大拆大建之中；如何在渐进的发展中织补城市肌理，是在城市这部叠写
+    type: text
+  - name: text_030
+    label: text_030 · 南京地图叠写；地图来源：南京地图1907、南京地图1929、南京地图1948、南京卫星地图
+    type: text
+  - name: text_033
+    label: text_033 · 阿基米德重写本和上海图书馆藏宋刻元公文纸印本
+    type: text
+  - name: text_034
+    label: text_034 · 阿基米德重写本：13世纪的祈祷书文字覆盖着10世纪抄写的阿基米德著作，底层文字与几何图仍隐约可辨。
+    type: text
+  - name: text_035
+    label: text_035 · 上海图书馆藏宋刻元公文纸印本：图版采自《上海图书馆藏宋本图录（修订本）》，上海古籍出版社，2022。
+    type: text
+- name: lectures
+  label: 中文 · lectures
+  type: file
+  path: content/lectures.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 美国城市与区域规划史学会（SACRPH）第21届全国规划史大会会议手册封面
+    type: text
+  - name: alt_001
+    label: alt_001 · 国际规划史学会（IPHS）第21届双年会：“亚特兰大十字路口”封面
+    type: text
+  - name: alt_002
+    label: alt_002 · “什么是建筑研究？”第三届苏黎世联邦理工学院—东南大学博士生交流论坛封面
+    type: text
+  - name: alt_003
+    label: alt_003 · “基于知识的建筑：建筑学二年级设计教学方法”研讨会封面
+    type: text
+  - name: alt_004
+    label: alt_004 · “建筑101：追问基础”国际会议封面
+    type: text
+  - name: alt_005
+    label: alt_005 · 中国高等学校建筑教育学术研讨会；收录于《中国高等学校建筑教育学术研讨会论文集》封面
+    type: text
+  - name: alt_006
+    label: alt_006 · 美国建筑史学会（SAH）第72届国际年会征集通知封面
+    type: text
+  - name: alt_007
+    label: alt_007 · “当代建筑研究前沿”苏黎世联邦理工学院—东南大学博士生交流论坛封面
+    type: text
+  - name: alt_008
+    label: alt_008 · “壹江肆城”建筑院校青年学者论坛封面
+    type: text
+  - name: alt_009
+    label: alt_009 · 开始∙设计——2023全国建筑设计基础教学研讨会海报
+    type: text
+  - name: alt_010
+    label: alt_010 · 议题与方法——建筑学二年级设计教学探讨海报
+    type: text
+  - name: alt_011
+    label: alt_011 · 建筑设计理论与方法——平面组织与立面逻辑海报
+    type: text
+  - name: alt_012
+    label: alt_012 · Urbanism Lightning Talk with the LCAU Visiting Scholars poster
+    type: text
+  - name: alt_013
+    label: alt_013 · ISUF STGO 2026
+    type: text
+  - name: alt_014
+    label: alt_014 · Asian Urban Futures 2026 conference flyer, first page
+    type: text
+  - name: image_000
+    label: image_000 · media/lectures/sacrph-2026.jpg
+    type: image
+  - name: image_001
+    label: image_001 · media/lectures/iphs-2026.webp
+    type: image
+  - name: image_002
+    label: image_002 · media/lectures/eth-seu-2023.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/lectures/knowledge-2023.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/lectures/architecture-101.png
+    type: image
+  - name: image_005
+    label: image_005 · media/lectures/education-2022.jpg
+    type: image
+  - name: image_006
+    label: image_006 · media/lectures/sah-2019.jpg
+    type: image
+  - name: image_007
+    label: image_007 · media/lectures/eth-seu-2019.jpg
+    type: image
+  - name: image_008
+    label: image_008 · media/lectures/river-2018.jpg
+    type: image
+  - name: image_009
+    label: image_009 · media/lectures/begin-design-2023.png
+    type: image
+  - name: image_010
+    label: image_010 · media/lectures/bucea-2025.png
+    type: image
+  - name: image_011
+    label: image_011 · media/lectures/hpu-2024.png
+    type: image
+  - name: image_012
+    label: image_012 · media/lectures/mit-lcau-2026.png
+    type: image
+  - name: image_013
+    label: image_013 · media/lectures/isuf-2026.png
+    type: image
+  - name: image_014
+    label: image_014 · media/lectures/asian-urban-futures-2026.png
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_026
+    label: link_026 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: link_100
+    label: link_100 · https://sacrph.org/wp-content/uploads/2026/09/SACRPH-2026-Confere
+    type: string
+  - name: link_101
+    label: link_101 · https://design.gatech.edu/iphs2026
+    type: string
+  - name: link_102
+    label: link_102 · https://arch.seu.edu.cn/2023/1025/c9122a469787/page.htm
+    type: string
+  - name: link_103
+    label: link_103 · https://arch.seu.edu.cn/jz_en/2023/0320/c41158a438908/page.htm
+    type: string
+  - name: link_104
+    label: link_104 · https://msd.unimelb.edu.au/belt/home/events/call-for-participatio
+    type: string
+  - name: link_105
+    label: link_105 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_106
+    label: link_106 · https://sah.org/2019/01/08/society-of-architectural-historians-to
+    type: string
+  - name: link_107
+    label: link_107 · https://arch.seu.edu.cn/2019/0520/c9118a273996/page.htm
+    type: string
+  - name: link_108
+    label: link_108 · https://caup.tongji.edu.cn/bd/c4/c33362a310724/page.htm
+    type: string
+  - name: link_109
+    label: link_109 · https://mp.weixin.qq.com/s/-ehuPr5G6txUIsmXw_Weng
+    type: string
+  - name: link_110
+    label: link_110 · https://jzxy.bucea.edu.cn/xyxx/xwxx/d14df33bb32a43ee95b994f21e900
+    type: string
+  - name: link_111
+    label: link_111 · https://jzys.hpu.edu.cn/info/1013/3100.htm
+    type: string
+  - name: link_112
+    label: link_112 · https://lcau.mit.edu/news/urbanism-and-visiting-scholar-lightning
+    type: string
+  - name: link_113
+    label: link_113 · https://www.uc.cl/agenda/actividad/international-seminar-on-urban
+    type: string
+  - name: link_114
+    label: link_114 · https://sul.mit.edu/latests-news-media/asian-urban-futures-sympos
+    type: string
+  - name: text_000
+    label: text_000 · 讲座 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 讲座
+    type: text
+  - name: text_008
+    label: text_008 · Lectures
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · 东南大学建筑学院
+    type: text
+  - name: text_051
+    label: text_051 · 中国南京
+    type: text
+  - name: text_100
+    label: 'text_100 · Defining the Capital: Contesting Beijing’s Spatial Production
+      and'
+    type: text
+  - name: text_101
+    label: text_101 · Xusheng Huang | 2026 | 21st National Conference on Planning
+      Histo
+    type: text
+  - name: text_102
+    label: text_102 · University of Cincinnati, Cincinnati, Ohio, U.S.A.
+    type: text
+  - name: text_103
+    label: 'text_103 · Commerce, Governance, and Politics: Quanye Exhibitions and
+      Market'
+    type: text
+  - name: text_104
+    label: text_104 · Xusheng Huang | 2026 | 21st Biennial Conference of the Internatio
+    type: text
+  - name: text_105
+    label: text_105 · Georgia Institute of Technology, Atlanta, Georgia, U.S.A.
+    type: text
+  - name: text_106
+    label: 'text_106 · A Street, a Boulevard, a Fortified Space: Translations of Modern '
+    type: text
+  - name: text_107
+    label: 'text_107 · Xusheng Huang | 2023 | What is Architectural Research: ETH-SEU
+      Ph'
+    type: text
+  - name: text_108
+    label: text_108 · ETH Zurich, Zurich, Switzerland
+    type: text
+  - name: text_109
+    label: 'text_109 · Relations: A Personal Observation on What and How to Teach
+      in Chi'
+    type: text
+  - name: text_110
+    label: 'text_110 · Xusheng Huang | 2023 | Knowledge-based Architecture: Teaching
+      Met'
+    type: text
+  - name: text_111
+    label: text_111 · Southeast University, Nanjing, China
+    type: text
+  - name: text_112
+    label: 'text_112 · Values, Methods, and Creativity: Reflections on Design Ability
+      as'
+    type: text
+  - name: text_113
+    label: 'text_113 · Xusheng Huang | 2023 | Architecture 101: Questioning the Fundamen'
+    type: text
+  - name: text_114
+    label: text_114 · School of Architecture, Planning and Landscape at Newcastle
+      Unive
+    type: text
+  - name: text_115
+    label: text_115 · 城市建筑：东南大学二年级基础教学与设计方法探讨
+    type: text
+  - name: text_116
+    label: text_116 · 黄旭升｜2022｜中国高等学校建筑教育学术研讨会；收录于《中国高等学校建筑教育学术研讨会论文集》
+    type: text
+  - name: text_117
+    label: text_117 · 北京：中国建筑工业出版社
+    type: text
+  - name: text_118
+    label: 'text_118 · A Contested Place: Dongan Market in Republican Beijing'
+    type: text
+  - name: text_119
+    label: text_119 · Xusheng Huang | 2019 | 72nd Annual International Conference
+      of th
+    type: text
+  - name: text_120
+    label: text_120 · Providence, Rhode Island, U.S.A.
+    type: text
+  - name: text_121
+    label: 'text_121 · A Method of Design: Prof. Dietmar Eberle’s Teaching at SEU'
+    type: text
+  - name: text_122
+    label: 'text_122 · Xusheng Huang | 2019 | Advanced Research in Architecture Today:
+      2'
+    type: text
+  - name: text_123
+    label: text_123 · Southeast University, Nanjing, China
+    type: text
+  - name: text_124
+    label: text_124 · 自发与规训——以北京天桥为例的近代城市空间史研究
+    type: text
+  - name: text_125
+    label: text_125 · 黄旭升｜2018｜“壹江肆城”建筑院校青年学者论坛
+    type: text
+  - name: text_126
+    label: text_126 · 同济大学，中国上海
+    type: text
+  - name: text_127
+    label: text_127 · 城市与建筑：东南大学本科一、二年级设计教学衔接探讨
+    type: text
+  - name: text_128
+    label: text_128 · 黄旭升｜2023｜开始设计——2023全国建筑设计基础教学研讨会
+    type: text
+  - name: text_129
+    label: text_129 · 议题与方法——建筑学二年级设计教学探讨
+    type: text
+  - name: text_130
+    label: text_130 · 黄旭升｜2025｜北京建筑大学，学术午餐
+    type: text
+  - name: text_131
+    label: text_131 · 建筑设计理论与方法——平面组织与立面逻辑
+    type: text
+  - name: text_132
+    label: text_132 · 黄旭升｜2024｜河南理工大学建筑与艺术设计学院
+    type: text
+  - name: text_133
+    label: text_133 · 烟台大学，中国烟台
+    type: text
+  - name: text_134
+    label: text_134 · 建艺学院学科发展系列讲座
+    type: text
+  - name: text_135
+    label: text_135 · Digital approaches to urban history
+    type: text
+  - name: text_136
+    label: text_136 · Xusheng Huang | 2026 | Urbanism Lightning Talk with the LCAU
+      Visi
+    type: text
+  - name: text_137
+    label: text_137 · MIT
+    type: text
+  - name: text_138
+    label: text_138 · Street Vitality and Built Environment across Historical Periods
+      U
+    type: text
+  - name: text_139
+    label: text_139 · Yan Zhou, Xusheng Huang | 2026
+    type: text
+  - name: text_140
+    label: 'text_140 · ISUF 2026 — Unlocking Urban Dynamics: Exploring Intelligences
+      and'
+    type: text
+  - name: text_141
+    label: 'text_141 · Relief from the Megacity: Building Future Capacity'
+    type: text
+  - name: text_142
+    label: 'text_142 · Xusheng Huang | 2026 | Asian Urban Futures: Technology, Developme'
+    type: text
+  - name: text_143
+    label: text_143 · MIT, CRE Lecture Hall (9-354)
+    type: text
+- name: projects
+  label: 中文 · projects
+  type: file
+  path: content/projects.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 南京公共空间的类型和形态
+    type: text
+  - name: alt_001
+    label: alt_001 · 南京公共空间元素：街道
+    type: text
+  - name: alt_002
+    label: alt_002 · 南京公共空间元素：广场
+    type: text
+  - name: image_000
+    label: image_000 · media/research-types-forms.jpg
+    type: image
+  - name: image_001
+    label: image_001 · media/research-streets.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/research-squares.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_010
+    label: link_010 · research-types-forms.html
+    type: string
+  - name: link_011
+    label: link_011 · research-streets.html
+    type: string
+  - name: link_012
+    label: link_012 · research-squares.html
+    type: string
+  - name: link_026
+    label: link_026 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 研究 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 研究
+    type: text
+  - name: text_008
+    label: text_008 · RESEARCH
+    type: text
+  - name: text_010
+    label: text_010 · 南京公共空间的类型和形态
+    type: text
+  - name: text_011
+    label: text_011 · 南京公共空间元素：街道
+    type: text
+  - name: text_012
+    label: text_012 · 南京公共空间元素：广场
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · 东南大学建筑学院
+    type: text
+  - name: text_051
+    label: text_051 · 中国南京
+    type: text
+- name: publications
+  label: 中文 · publications
+  type: file
+  path: content/publications.json
+  format: json
+  fields:
+  - name: alt_010
+    label: alt_010 · 建筑教育的价值、方法和组织：迪特玛·埃伯勒访谈：出版物封面
+    type: text
+  - name: alt_013
+    label: alt_013 · 建筑结构——理论探索与教学训练：出版物封面
+    type: text
+  - name: alt_016
+    label: alt_016 · 《建筑学报》2024年第03期封面：知识架构与设计创新
+    type: text
+  - name: alt_019
+    label: alt_019 · “建筑计划”——理论探索与教学训练：出版物封面
+    type: text
+  - name: alt_022
+    label: alt_022 · 建造实践与设计教学——对2018同济国际建造节东南大学获奖作品的思考：出版物封面
+    type: text
+  - name: alt_024
+    label: alt_024 · 表皮的自主性——理论探索与教学训练：出版物封面
+    type: text
+  - name: alt_027
+    label: alt_027 · 苏黎世联邦理工学院模式：建构以设计为中心的师资结构：出版物封面
+    type: text
+  - name: alt_030
+    label: alt_030 · 从城市到建筑——分解与整合的建筑设计教学探讨：出版物封面
+    type: text
+  - name: alt_033
+    label: alt_033 · 城市建筑：东南大学二年级基础教学与设计方法探讨：出版物封面
+    type: text
+  - name: alt_036
+    label: alt_036 · 基础知识的分解传递——东南大学二年级建筑设计教学试验探索：出版物封面
+    type: text
+  - name: alt_040
+    label: alt_040 · “好”小区“好房子”视角下的国际高品质住房建设实践经验及启示：出版物封面
+    type: text
+  - name: alt_042
+    label: alt_042 · 迈向理想的现实主义——鲍姆施拉格-埃伯勒建筑事务所的住宅设计：出版物封面
+    type: text
+  - name: alt_045
+    label: alt_045 · 教育建筑的空间组织——以瑞士3所紧凑型学校为例：出版物封面
+    type: text
+  - name: alt_060
+    label: alt_060 · Planning Perspectives 期刊封面
+    type: text
+  - name: alt_062
+    label: 'alt_062 · The Transfer of Foreign Modernity in Beijing: The New Urban
+      Space'
+    type: text
+  - name: alt_064
+    label: 'alt_064 · Space, State, and Crowds: Urban Squares on Beijing’s Central
+      Axis'
+    type: text
+  - name: alt_066
+    label: 'alt_066 · Between a Government Project and a Commercial Space for Ordinary '
+    type: text
+  - name: alt_068
+    label: alt_068 · 一种设计方法：出版物封面
+    type: text
+  - name: image_010
+    label: image_010 · media/publications/cover-010.png
+    type: image
+  - name: image_013
+    label: image_013 · media/publications/cover-013.png
+    type: image
+  - name: image_016
+    label: image_016 · media/publications/cover-016.png
+    type: image
+  - name: image_019
+    label: image_019 · media/publications/cover-019.png
+    type: image
+  - name: image_022
+    label: image_022 · media/publications/cover-022.png
+    type: image
+  - name: image_024
+    label: image_024 · media/publications/cover-024.png
+    type: image
+  - name: image_027
+    label: image_027 · media/publications/cover-027.png
+    type: image
+  - name: image_030
+    label: image_030 · media/publications/cover-030.png
+    type: image
+  - name: image_033
+    label: image_033 · media/publications/cover-033.png
+    type: image
+  - name: image_036
+    label: image_036 · media/publications/cover-036.png
+    type: image
+  - name: image_040
+    label: image_040 · media/publications/cover-040.png
+    type: image
+  - name: image_042
+    label: image_042 · media/publications/cover-042.png
+    type: image
+  - name: image_045
+    label: image_045 · media/publications/cover-045.png
+    type: image
+  - name: image_060
+    label: image_060 · media/publications/planning-perspectives.jpg
+    type: image
+  - name: image_062
+    label: image_062 · media/publications/text_062-first-page.png
+    type: image
+  - name: image_064
+    label: image_064 · media/publications/text_064-first-page.png
+    type: image
+  - name: image_066
+    label: image_066 · media/publications/text_066-first-page.png
+    type: image
+  - name: image_068
+    label: image_068 · media/publications/cover-068.png
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_006
+    label: link_006 · https://kns.cnki.net/kcms2/article/abstract?v=GJlEMrJefi-OlcE0KI-
+    type: string
+  - name: link_007
+    label: link_007 · https://kns.cnki.net/kcms2/article/abstract?v=GJlEMrJefi-OlcE0KI-
+    type: string
+  - name: link_008
+    label: link_008 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_009
+    label: link_009 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_010
+    label: link_010 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_011
+    label: link_011 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_012
+    label: link_012 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_013
+    label: link_013 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_014
+    label: link_014 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_015
+    label: link_015 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_016
+    label: link_016 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_017
+    label: link_017 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_018
+    label: link_018 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_019
+    label: link_019 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_020
+    label: link_020 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_021
+    label: link_021 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_022
+    label: link_022 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_023
+    label: link_023 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_024
+    label: link_024 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_025
+    label: link_025 · https://kns.cnki.net/kcms2/article/abstract?v=QkNI1wCrri-HLVFDYJf
+    type: string
+  - name: link_026
+    label: link_026 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: link_027
+    label: link_027 · https://kns.cnki.net/kcms2/article/abstract?v=ARzRQ-bsxFDJaHOe8c1
+    type: string
+  - name: link_028
+    label: link_028 · https://kns.cnki.net/kcms2/article/abstract?v=ARzRQ-bsxFCn5bRraQe
+    type: string
+  - name: link_029
+    label: link_029 · https://kns.cnki.net/kcms2/article/abstract?v=ARzRQ-bsxFBbGfI0SA2
+    type: string
+  - name: link_060
+    label: link_060 · https://www.tandfonline.com/doi/full/10.1080/02665433.2024.237388
+    type: string
+  - name: link_062
+    label: link_062 · https://www.cambridge.org/core/journals/urban-history/article/abs
+    type: string
+  - name: link_064
+    label: link_064 · https://www.tandfonline.com/doi/full/10.1080/13264826.2019.165627
+    type: string
+  - name: link_066
+    label: link_066 · https://www.jstor.org/content/oa_chapter_edited/j.ctv32r02jc.10?s
+    type: string
+  - name: link_068
+    label: link_068 · https://arch.seu.edu.cn/2023/0225/c9118a435176/page.htm
+    type: string
+  - name: text_000
+    label: text_000 · 文章 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 文章
+    type: text
+  - name: text_008
+    label: text_008 · Publications
+    type: text
+  - name: text_009
+    label: text_009 · 建筑设计与理论
+    type: text
+  - name: text_010
+    label: text_010 · 建筑教育的价值、方法和组织：迪特玛·埃伯勒访谈
+    type: text
+  - name: text_011
+    label: text_011 · 黄旭升、迪特玛·埃伯勒｜《建筑师》2026（02）
+    type: text
+  - name: text_012
+    label: text_012 · 查看论文
+    type: text
+  - name: text_013
+    label: text_013 · 建筑结构——理论探索与教学训练
+    type: text
+  - name: text_014
+    label: text_014 · 黄旭升｜《新建筑》2025（06）：108–114。
+    type: text
+  - name: text_015
+    label: text_015 · 查看论文
+    type: text
+  - name: text_016
+    label: text_016 · 知识架构与设计创新——东南大学二年级建筑设计基础课程探讨
+    type: text
+  - name: text_017
+    label: text_017 · 黄旭升｜《建筑学报》2024（03）：7–13。
+    type: text
+  - name: text_018
+    label: text_018 · 查看论文
+    type: text
+  - name: text_019
+    label: text_019 · “建筑计划”——理论探索与教学训练
+    type: text
+  - name: text_020
+    label: text_020 · 黄旭升｜《新建筑》2022（05）：117–123。
+    type: text
+  - name: text_021
+    label: text_021 · 查看论文
+    type: text
+  - name: text_022
+    label: text_022 · 建造实践与设计教学——对2018同济国际建造节东南大学获奖作品的思考
+    type: text
+  - name: text_023
+    label: text_023 · 黄旭升｜《室内设计与装修》2021（11）：112–113。
+    type: text
+  - name: text_024
+    label: text_024 · 表皮的自主性——理论探索与教学训练
+    type: text
+  - name: text_025
+    label: text_025 · 黄旭升｜《新建筑》2021（05）：90–94。
+    type: text
+  - name: text_026
+    label: text_026 · 查看论文
+    type: text
+  - name: text_027
+    label: text_027 · 苏黎世联邦理工学院模式：建构以设计为中心的师资结构
+    type: text
+  - name: text_028
+    label: text_028 · 迪特玛·埃伯勒 著，黄旭升 译｜《建筑学报》2021（04）：15–16。
+    type: text
+  - name: text_029
+    label: text_029 · 查看论文
+    type: text
+  - name: text_030
+    label: text_030 · 从城市到建筑——分解与整合的建筑设计教学探讨
+    type: text
+  - name: text_031
+    label: text_031 · 黄旭升、朱渊、郭菂｜《建筑学报》2021（03）：95–99。
+    type: text
+  - name: text_032
+    label: text_032 · 查看论文
+    type: text
+  - name: text_033
+    label: text_033 · 城市建筑：东南大学二年级基础教学与设计方法探讨
+    type: text
+  - name: text_034
+    label: text_034 · 黄旭升｜2022中国高等学校建筑教育学术研讨会暨全国高校建筑学院长系主任大会，2023
+    type: text
+  - name: text_035
+    label: text_035 · 查看论文
+    type: text
+  - name: text_036
+    label: text_036 · 基础知识的分解传递——东南大学二年级建筑设计教学试验探索
+    type: text
+  - name: text_037
+    label: text_037 · 朱渊、黄旭升、郭菂｜2020—2021全国高等学校建筑教育学术研讨会暨院长系主任大会，2021
+    type: text
+  - name: text_038
+    label: text_038 · 城市空间历史与遗产
+    type: text
+  - name: text_040
+    label: text_040 · “好”小区“好房子”视角下的国际高品质住房建设实践经验及启示
+    type: text
+  - name: text_041
+    label: text_041 · 陈俊海、鲍莉、黄旭升、郭菂、王翰乾｜《中外建筑》2026（06）
+    type: text
+  - name: text_042
+    label: text_042 · 迈向理想的现实主义——鲍姆施拉格-埃伯勒建筑事务所的住宅设计
+    type: text
+  - name: text_043
+    label: text_043 · 黄旭升｜《建筑技艺》2024（07）：63–69。
+    type: text
+  - name: text_044
+    label: text_044 · 查看论文
+    type: text
+  - name: text_045
+    label: text_045 · 教育建筑的空间组织——以瑞士3所紧凑型学校为例
+    type: text
+  - name: text_046
+    label: text_046 · 黄旭升｜《室内设计与装修》2021（07）：120–121。
+    type: text
+  - name: text_047
+    label: text_047 · 查看论文
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · 东南大学建筑学院
+    type: text
+  - name: text_051
+    label: text_051 · 中国南京
+    type: text
+  - name: text_060
+    label: 'text_060 · Spatial Informality, Urban Regularization, and Social Resistance:'
+    type: text
+  - name: text_061
+    label: 'text_061 · Huang, Xusheng｜Planning Perspectives 40 (2), 2025: 301–325.'
+    type: text
+  - name: text_062
+    label: 'text_062 · The Transfer of Foreign Modernity in Beijing: The New Urban
+      Space'
+    type: text
+  - name: text_063
+    label: 'text_063 · Huang, Xusheng｜Urban History 51, 2024: 171–197.'
+    type: text
+  - name: text_064
+    label: 'text_064 · Space, State, and Crowds: Urban Squares on Beijing’s Central
+      Axis'
+    type: text
+  - name: text_065
+    label: 'text_065 · Huang, Xusheng｜Architectural Theory Review 23 (2), 2019: 214–232.'
+    type: text
+  - name: text_066
+    label: 'text_066 · Between a Government Project and a Commercial Space for Ordinary '
+    type: text
+  - name: text_067
+    label: text_067 · Huang, Xusheng｜In Mobs and Microbes. Market Halls, Civic Order,
+      a
+    type: text
+  - name: text_068
+    label: text_068 · 一种设计方法
+    type: text
+  - name: text_069
+    label: text_069 · 迪特玛·埃伯勒、弗洛里安·艾歇尔 编；教学组 译｜南京：东南大学出版社，2022。
+    type: text
+- name: research-squares
+  label: 中文 · research-squares
+  type: file
+  path: content/research-squares.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 南京公共空间元素：广场，第1页
+    type: text
+  - name: alt_001
+    label: alt_001 · 南京公共空间元素：广场，第2页
+    type: text
+  - name: alt_002
+    label: alt_002 · 南京公共空间元素：广场，第3页
+    type: text
+  - name: image_000
+    label: image_000 · media/research/squares/page-01.jpg
+    type: image
+  - name: image_001
+    label: image_001 · media/research/squares/page-02.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/research/squares/page-03.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_011
+    label: link_011 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 南京公共空间元素：广场 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 南京公共空间元素：广场
+    type: text
+  - name: text_008
+    label: text_008 · 大学生科研训练计划（srtp项目）
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: research-streets
+  label: 中文 · research-streets
+  type: file
+  path: content/research-streets.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 南京公共空间元素：街道，第1页
+    type: text
+  - name: alt_001
+    label: alt_001 · 南京公共空间元素：街道，第2页
+    type: text
+  - name: alt_002
+    label: alt_002 · 南京公共空间元素：街道，第3页
+    type: text
+  - name: image_000
+    label: image_000 · media/research/streets/page-01.jpg
+    type: image
+  - name: image_001
+    label: image_001 · media/research/streets/page-02.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/research/streets/page-03.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_011
+    label: link_011 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 南京公共空间元素：街道 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 南京公共空间元素：街道
+    type: text
+  - name: text_008
+    label: text_008 · 大学生科研训练计划（srtp项目）
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: research-types-forms
+  label: 中文 · research-types-forms
+  type: file
+  path: content/research-types-forms.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 南京公共空间的类型和形态，第1页
+    type: text
+  - name: alt_001
+    label: alt_001 · 南京公共空间的类型和形态，第2页
+    type: text
+  - name: alt_002
+    label: alt_002 · 南京公共空间的类型和形态，第3页
+    type: text
+  - name: alt_003
+    label: alt_003 · 南京公共空间的类型和形态，第4页
+    type: text
+  - name: alt_004
+    label: alt_004 · 南京公共空间的类型和形态，第5页
+    type: text
+  - name: alt_005
+    label: alt_005 · 南京公共空间的类型和形态，第6页
+    type: text
+  - name: alt_006
+    label: alt_006 · 南京公共空间的类型和形态，第7页
+    type: text
+  - name: alt_007
+    label: alt_007 · 南京公共空间的类型和形态，第8页
+    type: text
+  - name: alt_008
+    label: alt_008 · 南京公共空间的类型和形态，第9页
+    type: text
+  - name: alt_009
+    label: alt_009 · 南京公共空间的类型和形态，第10页
+    type: text
+  - name: alt_010
+    label: alt_010 · 南京公共空间的类型和形态，第11页
+    type: text
+  - name: alt_011
+    label: alt_011 · 南京公共空间的类型和形态，第12页
+    type: text
+  - name: alt_012
+    label: alt_012 · 南京公共空间的类型和形态，第13页
+    type: text
+  - name: alt_013
+    label: alt_013 · 南京公共空间的类型和形态，第14页
+    type: text
+  - name: alt_014
+    label: alt_014 · 南京公共空间的类型和形态，第15页
+    type: text
+  - name: image_000
+    label: image_000 · media/research/types-forms/page-01.jpg
+    type: image
+  - name: image_001
+    label: image_001 · media/research/types-forms/page-02.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/research/types-forms/page-03.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/research/types-forms/page-04.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/research/types-forms/page-05.jpg
+    type: image
+  - name: image_005
+    label: image_005 · media/research/types-forms/page-06.jpg
+    type: image
+  - name: image_006
+    label: image_006 · media/research/types-forms/page-07.jpg
+    type: image
+  - name: image_007
+    label: image_007 · media/research/types-forms/page-08.jpg
+    type: image
+  - name: image_008
+    label: image_008 · media/research/types-forms/page-09.jpg
+    type: image
+  - name: image_009
+    label: image_009 · media/research/types-forms/page-10.jpg
+    type: image
+  - name: image_010
+    label: image_010 · media/research/types-forms/page-11.jpg
+    type: image
+  - name: image_011
+    label: image_011 · media/research/types-forms/page-12.jpg
+    type: image
+  - name: image_012
+    label: image_012 · media/research/types-forms/page-13.jpg
+    type: image
+  - name: image_013
+    label: image_013 · media/research/types-forms/page-14.jpg
+    type: image
+  - name: image_014
+    label: image_014 · media/research/types-forms/page-15.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_011
+    label: link_011 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 南京公共空间的类型和形态 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 南京公共空间的类型和形态
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-envelope
+  label: 中文 · studio-envelope
+  type: file
+  path: content/studio-envelope.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 表皮 Envelope
+    type: text
+  - name: alt_002
+    label: alt_002 · 表皮 Envelope
+    type: text
+  - name: alt_003
+    label: alt_003 · 赵峻柯表皮设计作品
+    type: text
+  - name: alt_004
+    label: alt_004 · 卞翔宇表皮设计作品
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-38.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/studio-page-39.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/b19-e8b5b5e5b3bbe69faf.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/c20-e58d9ee7bf94e5ae87.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_011
+    label: link_011 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 03 表皮 Envelope
+    type: text
+  - name: text_008
+    label: text_008 · 围绕建筑外立面与空间边界，研究河岸景观、相邻历史建筑、柱网节奏、开窗和阳台的关系，并通过效果图及立面、节点图表达。
+    type: text
+  - name: text_009
+    label: text_009 · 学生：毛敬言
+    type: text
+  - name: text_010
+    label: text_010 · 学生：徐友璐
+    type: text
+  - name: text_011
+    label: text_011 · 学生：赵峻柯
+    type: text
+  - name: text_012
+    label: text_012 · 学生：卞翔宇
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-materiality
+  label: 中文 · studio-materiality
+  type: file
+  path: content/studio-materiality.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 材料 Materiality
+    type: text
+  - name: alt_002
+    label: alt_002 · 郭音音材料作业第二页
+    type: text
+  - name: alt_003
+    label: alt_003 · 材料 Materiality
+    type: text
+  - name: alt_004
+    label: alt_004 · 材料 Materiality
+    type: text
+  - name: alt_005
+    label: alt_005 · 王赫筠学生作业
+    type: text
+  - name: alt_006
+    label: alt_006 · 王赫筠学生作业
+    type: text
+  - name: alt_007
+    label: alt_007 · 罗远烽学生作业
+    type: text
+  - name: alt_008
+    label: alt_008 · 罗远烽学生作业
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-44.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/materiality-guo-yinyin-02.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/studio-page-45.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/studio-page-46.jpg
+    type: image
+  - name: image_005
+    label: image_005 · media/2026/11/materiality-wang-heyun-01.jpg
+    type: image
+  - name: image_006
+    label: image_006 · media/2026/11/materiality-wang-heyun-02.jpg
+    type: image
+  - name: image_007
+    label: image_007 · media/2026/11/materiality-luo-yuanfeng-01.jpg
+    type: image
+  - name: image_008
+    label: image_008 · media/2026/11/materiality-luo-yuanfeng-02.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_015
+    label: link_015 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 05 材料 Materiality
+    type: text
+  - name: text_008
+    label: text_008 · 比较砂浆、木材、瓦、混凝土和砖等材料的质感与光线表现，研究室内氛围、结构表达和使用空间之间的关系。材料参考、模型和室内图像呈现了不
+    type: text
+  - name: text_009
+    label: text_009 · 学生：郭音音
+    type: text
+  - name: text_010
+    label: text_010 · 学生：吉天宇
+    type: text
+  - name: text_011
+    label: text_011 · 学生：王赫筠
+    type: text
+  - name: text_012
+    label: text_012 · 学生：罗远烽
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-place
+  label: 中文 · studio-place
+  type: file
+  path: content/studio-place.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 场所 Place
+    type: text
+  - name: alt_002
+    label: alt_002 · 场所 Place
+    type: text
+  - name: alt_003
+    label: alt_003 · 李锶涵学生作业
+    type: text
+  - name: alt_004
+    label: alt_004 · 赵峻柯学生作业
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-30.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/studio-page-31.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/place-li-sihan-01.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/place-zhao-junke-01.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_011
+    label: link_011 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 01 场所 Place
+    type: text
+  - name: text_008
+    label: text_008 · 从场地观察开始，结合南京老城区街巷、河岸、建筑肌理与公共空间，形成场地模型、图底分析和初步体量方案。
+    type: text
+  - name: text_009
+    label: text_009 · 学生：朱佳真
+    type: text
+  - name: text_010
+    label: text_010 · 学生：李翔宇
+    type: text
+  - name: text_011
+    label: text_011 · 学生：李锶涵
+    type: text
+  - name: text_012
+    label: text_012 · 学生：赵峻柯
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-program
+  label: 中文 · studio-program
+  type: file
+  path: content/studio-program.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 计划 Program
+    type: text
+  - name: alt_002
+    label: alt_002 · 计划 Program
+    type: text
+  - name: alt_003
+    label: alt_003 · Zhu Jiazhen学生作业
+    type: text
+  - name: alt_004
+    label: alt_004 · Zhu Jiazhen学生作业
+    type: text
+  - name: alt_005
+    label: alt_005 · 王雨潇学生作业
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-41.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/studio-page-42.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/program-zhu-jiazhen-01.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/program-zhu-jiazhen-02.jpg
+    type: image
+  - name: image_005
+    label: image_005 · media/2026/11/program-wang-yuxiao-01.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_012
+    label: link_012 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 04 计划 Program
+    type: text
+  - name: text_008
+    label: text_008 · 以功能组织和面积分配为重点，运用楼层平面、剖面、体量模型与面积表讨论不同使用需求和空间序列。
+    type: text
+  - name: text_009
+    label: text_009 · 学生：姜雨
+    type: text
+  - name: text_010
+    label: text_010 · 学生：毛敬言
+    type: text
+  - name: text_011
+    label: text_011 · 学生：Zhu Jiazhen
+    type: text
+  - name: text_012
+    label: text_012 · 学生：王雨潇
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-project
+  label: 中文 · studio-project
+  type: file
+  path: content/studio-project.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 综合设计 Project
+    type: text
+  - name: alt_002
+    label: alt_002 · 综合设计 Project
+    type: text
+  - name: alt_003
+    label: alt_003 · 综合设计 Project
+    type: text
+  - name: alt_004
+    label: alt_004 · 综合设计 Project
+    type: text
+  - name: alt_005
+    label: alt_005 · 综合设计 Project
+    type: text
+  - name: alt_006
+    label: alt_006 · 综合设计 Project
+    type: text
+  - name: alt_007
+    label: alt_007 · 卞翔宇学生作业
+    type: text
+  - name: alt_008
+    label: alt_008 · 卞翔宇学生作业
+    type: text
+  - name: alt_009
+    label: alt_009 · 卞翔宇学生作业
+    type: text
+  - name: alt_010
+    label: alt_010 · Zhang Xujia学生作业
+    type: text
+  - name: alt_011
+    label: alt_011 · Zhang Xujia学生作业
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-48.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/studio-page-49.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/studio-page-50.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/studio-page-51.jpg
+    type: image
+  - name: image_005
+    label: image_005 · media/2026/11/studio-page-52.jpg
+    type: image
+  - name: image_006
+    label: image_006 · media/2026/11/studio-page-53.jpg
+    type: image
+  - name: image_007
+    label: image_007 · media/2026/11/project-bian-xiangyu-01.jpg
+    type: image
+  - name: image_008
+    label: image_008 · media/2026/11/project-bian-xiangyu-02.jpg
+    type: image
+  - name: image_009
+    label: image_009 · media/2026/11/project-bian-xiangyu-03.jpg
+    type: image
+  - name: image_010
+    label: image_010 · media/2026/11/project-zhang-xujia-01.jpg
+    type: image
+  - name: image_011
+    label: image_011 · media/2026/11/project-zhang-xujia-02.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_018
+    label: link_018 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 06 综合设计 Project
+    type: text
+  - name: text_008
+    label: text_008 · 综合前述场所、结构、表皮、计划与材料研究，形成完整的建筑设计表达。作品包括南京河岸社区方案，以及题为 Montaigne
+      的苏黎世
+    type: text
+  - name: text_009
+    label: text_009 · 学生：Ding Xin
+    type: text
+  - name: text_010
+    label: text_010 · 学生：Zhang Junyi
+    type: text
+  - name: text_011
+    label: text_011 · 学生：卞翔宇
+    type: text
+  - name: text_012
+    label: text_012 · 学生：Zhang Xujia
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: studio-structure
+  label: 中文 · studio-structure
+  type: file
+  path: content/studio-structure.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · 结构 Structure
+    type: text
+  - name: alt_002
+    label: alt_002 · 结构 Structure
+    type: text
+  - name: alt_003
+    label: alt_003 · 结构 Structure
+    type: text
+  - name: alt_004
+    label: alt_004 · 结构 Structure
+    type: text
+  - name: alt_005
+    label: alt_005 · 王雨潇学生作业
+    type: text
+  - name: alt_006
+    label: alt_006 · 赵峻柯学生作业
+    type: text
+  - name: image_001
+    label: image_001 · media/2026/11/studio-page-33.jpg
+    type: image
+  - name: image_002
+    label: image_002 · media/2026/11/studio-page-34.jpg
+    type: image
+  - name: image_003
+    label: image_003 · media/2026/11/studio-page-35.jpg
+    type: image
+  - name: image_004
+    label: image_004 · media/2026/11/studio-page-36.jpg
+    type: image
+  - name: image_005
+    label: image_005 · media/2026/11/structure-wang-yuxiao-01.jpg
+    type: image
+  - name: image_006
+    label: image_006 · media/2026/11/structure-zhao-junke-01.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_013
+    label: link_013 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学作品｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 02 结构 Structure
+    type: text
+  - name: text_008
+    label: text_008 · 在前一阶段的场所设计基础上，研究建筑结构体系。作品以南京老门西高密度历史街区为背景，展示木结构梁、板、柱的构成，以及平面、剖面和模
+    type: text
+  - name: text_009
+    label: text_009 · 学生：鲁瑞琪
+    type: text
+  - name: text_010
+    label: text_010 · 学生：董雨霏
+    type: text
+  - name: text_011
+    label: text_011 · 学生：王雨潇
+    type: text
+  - name: text_012
+    label: text_012 · 学生：赵峻柯
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · 东南大学建筑学院
+    type: text
+  - name: text_016
+    label: text_016 · 中国南京
+    type: text
+- name: teaching
+  label: 中文 · teaching
+  type: file
+  path: content/teaching.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 场所 Place
+    type: text
+  - name: alt_001
+    label: alt_001 · 结构 Structure
+    type: text
+  - name: alt_002
+    label: alt_002 · 表皮 Envelope
+    type: text
+  - name: alt_003
+    label: alt_003 · 计划 Program
+    type: text
+  - name: alt_004
+    label: alt_004 · 材料 Materiality
+    type: text
+  - name: alt_005
+    label: alt_005 · 综合设计 Project
+    type: text
+  - name: image_000
+    label: image_000 · media/teaching-covers/place.svg
+    type: image
+  - name: image_001
+    label: image_001 · media/teaching-covers/structure.svg
+    type: image
+  - name: image_002
+    label: image_002 · media/teaching-covers/envelope.svg
+    type: image
+  - name: image_003
+    label: image_003 · media/teaching-covers/program.svg
+    type: image
+  - name: image_004
+    label: image_004 · media/teaching-covers/materiality.svg
+    type: image
+  - name: image_005
+    label: image_005 · media/teaching-covers/project.svg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_006
+    label: link_006 · studio-place.html
+    type: string
+  - name: link_007
+    label: link_007 · studio-structure.html
+    type: string
+  - name: link_008
+    label: link_008 · studio-envelope.html
+    type: string
+  - name: link_009
+    label: link_009 · studio-program.html
+    type: string
+  - name: link_010
+    label: link_010 · studio-materiality.html
+    type: string
+  - name: link_011
+    label: link_011 · studio-project.html
+    type: string
+  - name: link_012
+    label: link_012 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 教学｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 场所 Place
+    type: text
+  - name: text_008
+    label: text_008 · 查看学生作品
+    type: text
+  - name: text_009
+    label: text_009 · 结构 Structure
+    type: text
+  - name: text_010
+    label: text_010 · 查看学生作品
+    type: text
+  - name: text_011
+    label: text_011 · 表皮 Envelope
+    type: text
+  - name: text_012
+    label: text_012 · 查看学生作品
+    type: text
+  - name: text_013
+    label: text_013 · 计划 Program
+    type: text
+  - name: text_014
+    label: text_014 · 查看学生作品
+    type: text
+  - name: text_015
+    label: text_015 · 材料 Materiality
+    type: text
+  - name: text_016
+    label: text_016 · 查看学生作品
+    type: text
+  - name: text_017
+    label: text_017 · 综合设计 Project
+    type: text
+  - name: text_018
+    label: text_018 · 查看学生作品
+    type: text
+  - name: text_019
+    label: text_019 · Urban Palimpsest Lab
+    type: text
+  - name: text_020
+    label: text_020 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_021
+    label: text_021 · 东南大学建筑学院
+    type: text
+  - name: text_022
+    label: text_022 · 中国南京
+    type: text
+- name: team
+  label: 中文 · team
+  type: file
+  path: content/team.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · 黄旭升肖像
+    type: text
+  - name: alt_010
+    label: alt_010 · 周燕照片
+    type: text
+  - name: alt_011
+    label: alt_011 · 卞翔宇照片
+    type: text
+  - name: alt_012
+    label: alt_012 · 俞嘉敏照片
+    type: text
+  - name: alt_013
+    label: alt_013 · 桂琦照片
+    type: text
+  - name: alt_014
+    label: alt_014 · 邹金铭照片
+    type: text
+  - name: image_000
+    label: image_000 · media/2026/11/codex-clipboard-02bd54db-5be0-478e-80ab-28a2e4e2372
+    type: image
+  - name: image_010
+    label: image_010 · media/team/zhou-yan-20261206.jpg
+    type: image
+  - name: image_011
+    label: image_011 · media/team/bian-xiangyu-20261206.jpg
+    type: image
+  - name: image_012
+    label: image_012 · media/team/yu-jiamin-20261206.jpg
+    type: image
+  - name: image_013
+    label: image_013 · media/team/gui-qi-20261206.jpg
+    type: image
+  - name: image_014
+    label: image_014 · media/team/zou-jinming-20261206.jpg
+    type: image
+  - name: link_000
+    label: link_000 · index.html
+    type: string
+  - name: link_006
+    label: link_006 · mailto:huang_xusheng@seu.edu.cn
+    type: string
+  - name: link_010
+    label: link_010 · mailto:1053894865@qq.com
+    type: string
+  - name: link_011
+    label: link_011 · mailto:bian_xiangyu@seu.edu.cn
+    type: string
+  - name: link_012
+    label: link_012 · mailto:yu_jiamin@seu.edu.cn
+    type: string
+  - name: link_013
+    label: link_013 · mailto:gui_qi@seu.edu.cn
+    type: string
+  - name: link_014
+    label: link_014 · mailto:zou_jinming@seu.edu.cn
+    type: string
+  - name: text_000
+    label: text_000 · 团队 | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 黄旭升
+    type: text
+  - name: text_008
+    label: text_008 · 黄旭升，东南大学建筑系副教授，东南大学建筑学硕士，苏黎世联邦理工学院（ETH Zurich）博士，新加坡苏黎世联邦理工学院研究中心
+    type: text
+  - name: text_009
+    label: text_009 · 研究方向为建筑设计与理论、城市设计与理论、建筑设计教学法，主持国家自然科学基金面上、青年等多项基金项目，2018年获江苏省双创博士
+    type: text
+  - name: text_010
+    label: text_010 · 与苏黎世瑞士联邦理工学院荣休教授迪特玛·埃伯勒（Dietmar Eberle）合作本科二年级建筑设计及名师前沿理论课程，探索建筑理
+    type: text
+  - name: text_011
+    label: text_011 · Urban Palimpsest Lab
+    type: text
+  - name: text_012
+    label: text_012 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_013
+    label: text_013 · 东南大学建筑学院
+    type: text
+  - name: text_014
+    label: text_014 · 中国南京
+    type: text
+  - name: text_040
+    label: text_040 · 团队
+    type: text
+  - name: text_050
+    label: text_050 · 周燕
+    type: text
+  - name: text_051
+    label: text_051 · 数字城市设计
+    type: text
+  - name: text_052
+    label: text_052 · 1053894865@qq.com
+    type: text
+  - name: text_053
+    label: text_053 · 卞翔宇
+    type: text
+  - name: text_054
+    label: text_054 · 文化活动中心及公共空间设计
+    type: text
+  - name: text_055
+    label: text_055 · bian_xiangyu@seu.edu.cn
+    type: text
+  - name: text_056
+    label: text_056 · 俞嘉敏
+    type: text
+  - name: text_057
+    label: text_057 · 广场包容性评估测度
+    type: text
+  - name: text_058
+    label: text_058 · yu_jiamin@seu.edu.cn
+    type: text
+  - name: text_059
+    label: text_059 · 桂琦
+    type: text
+  - name: text_061
+    label: text_061 · gui_qi@seu.edu.cn
+    type: text
+  - name: text_062
+    label: text_062 · 邹金铭
+    type: text
+  - name: text_064
+    label: text_064 · zou_jinming@seu.edu.cn
+    type: text
+- name: en-commercial
+  label: English · commercial
+  type: file
+  path: content/en/commercial.json
+  format: json
+  fields:
+  - name: text_000
+    label: text_000 · Commercial Spaces | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Commercial Spaces
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+  - name: text_017
+    label: 'text_017 · '
+    type: text
+- name: en-contact
+  label: English · contact
+  type: file
+  path: content/en/contact.json
+  format: json
+  fields:
+  - name: text_000
+    label: text_000 · Contact | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Contact
+    type: text
+  - name: text_009
+    label: text_009 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_010
+    label: text_010 · Department of Architecture, School of Architecture, Southeast
+      Uni
+    type: text
+  - name: text_011
+    label: text_011 · Nanjing, China
+    type: text
+  - name: text_012
+    label: text_012 · Faculty profile at Southeast University
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-index
+  label: English · index
+  type: file
+  path: content/en/index.json
+  format: json
+  fields:
+  - name: alt_013
+    label: alt_013 · The Archimedes Palimpsest and a book printed from Song woodblocks
+    type: text
+  - name: text_000
+    label: text_000 · Home | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Urban Palimpsest Lab
+    type: text
+  - name: text_008
+    label: text_008 · Urban Palimpsest Lab
+    type: text
+  - name: text_009
+    label: text_009 · Cities are not built in a day. A palimpsest originally referred
+      t
+    type: text
+  - name: text_011
+    label: text_011 · Urban Palimpsest Lab
+    type: text
+  - name: text_012
+    label: text_012 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_013
+    label: text_013 · School of Architecture, Southeast University
+    type: text
+  - name: text_014
+    label: text_014 · Nanjing, China
+    type: text
+  - name: text_020
+    label: text_020 · Urban Architecture
+    type: text
+  - name: text_021
+    label: 'text_021 · Architecture is part of the city, rather than an isolated object '
+    type: text
+  - name: text_022
+    label: text_022 · Urban Space
+    type: text
+  - name: text_023
+    label: text_023 · The types and forms of urban spaces record the processes of
+      urban
+    type: text
+  - name: text_024
+    label: text_024 · Urban History
+    type: text
+  - name: text_025
+    label: text_025 · Understanding a city begins with its history. All urban history
+      i
+    type: text
+  - name: text_026
+    label: text_026 · Urban Regeneration
+    type: text
+  - name: text_027
+    label: text_027 · Urban development alternates between rapid construction and
+      gradu
+    type: text
+  - name: text_030
+    label: 'text_030 · Nanjing map palimpsest. Sources: maps of Nanjing from 1907,
+      1929 '
+    type: text
+  - name: text_033
+    label: text_033 · The Archimedes Palimpsest and a book printed from Song woodblocks
+    type: text
+  - name: text_034
+    label: 'text_034 · The Archimedes Palimpsest: a thirteenth-century prayer book
+      overl'
+    type: text
+  - name: text_035
+    label: text_035 · A book printed from Song woodblocks on reused Yuan official
+      docum
+    type: text
+- name: en-lectures
+  label: English · lectures
+  type: file
+  path: content/en/lectures.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · Program of the 21st National Conference on Planning History,
+      SACR
+    type: text
+  - name: alt_001
+    label: 'alt_001 · 21st International Planning History Society (IPHS) Conference:
+      At'
+    type: text
+  - name: alt_002
+    label: alt_002 · “What Is Architectural Research?” Third ETH Zurich–Southeast
+      Univ
+    type: text
+  - name: alt_003
+    label: 'alt_003 · “Knowledge-Based Architecture: Second-Year Design Teaching Method'
+    type: text
+  - name: alt_004
+    label: 'alt_004 · “Architecture 101: Questioning the Fundamentals” International
+      Co'
+    type: text
+  - name: alt_005
+    label: alt_005 · Chinese Symposium on Architectural Education in Higher Education；
+    type: text
+  - name: alt_006
+    label: 'alt_006 · Call for Papers: 72nd Annual International Conference of the
+      Soci'
+    type: text
+  - name: alt_007
+    label: alt_007 · “Frontiers of Contemporary Architectural Research” ETH Zurich–Sou
+    type: text
+  - name: alt_008
+    label: alt_008 · “One River, Four Cities” Young Scholars Forum in Architecture
+      cov
+    type: text
+  - name: alt_009
+    label: 'alt_009 · Beginning Design: 2023 National Symposium on Foundational Archite'
+    type: text
+  - name: alt_010
+    label: 'alt_010 · Topics and Methods: Second-Year Architectural Design Teaching
+      pos'
+    type: text
+  - name: alt_011
+    label: 'alt_011 · Architectural Design Theory and Methods: Plan Organization and
+      Fa'
+    type: text
+  - name: alt_012
+    label: alt_012 · Urbanism Lightning Talk with the LCAU Visiting Scholars poster
+    type: text
+  - name: alt_013
+    label: alt_013 · ISUF STGO 2026
+    type: text
+  - name: alt_014
+    label: alt_014 · Asian Urban Futures 2026 conference flyer, first page
+    type: text
+  - name: text_000
+    label: text_000 · Lectures | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Lectures
+    type: text
+  - name: text_008
+    label: text_008 · Lectures
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · School of Architecture, Southeast University
+    type: text
+  - name: text_051
+    label: text_051 · Nanjing, China
+    type: text
+  - name: text_100
+    label: 'text_100 · Defining the Capital: Contesting Beijing’s Spatial Production
+      and'
+    type: text
+  - name: text_101
+    label: text_101 · Xusheng Huang | 2026 | 21st National Conference on Planning
+      Histo
+    type: text
+  - name: text_102
+    label: text_102 · University of Cincinnati, Cincinnati, Ohio, U.S.A.
+    type: text
+  - name: text_103
+    label: 'text_103 · Commerce, Governance, and Politics: Quanye Exhibitions and
+      Market'
+    type: text
+  - name: text_104
+    label: text_104 · Xusheng Huang | 2026 | 21st Biennial Conference of the Internatio
+    type: text
+  - name: text_105
+    label: text_105 · Georgia Institute of Technology, Atlanta, Georgia, U.S.A.
+    type: text
+  - name: text_106
+    label: 'text_106 · A Street, a Boulevard, a Fortified Space: Translations of Modern '
+    type: text
+  - name: text_107
+    label: 'text_107 · Xusheng Huang | 2023 | What is Architectural Research: ETH-SEU
+      Ph'
+    type: text
+  - name: text_108
+    label: text_108 · ETH Zurich, Zurich, Switzerland
+    type: text
+  - name: text_109
+    label: 'text_109 · Relations: A Personal Observation on What and How to Teach
+      in Chi'
+    type: text
+  - name: text_110
+    label: 'text_110 · Xusheng Huang | 2023 | Knowledge-based Architecture: Teaching
+      Met'
+    type: text
+  - name: text_111
+    label: text_111 · Southeast University, Nanjing, China
+    type: text
+  - name: text_112
+    label: 'text_112 · Values, Methods, and Creativity: Reflections on Design Ability
+      as'
+    type: text
+  - name: text_113
+    label: 'text_113 · Xusheng Huang | 2023 | Architecture 101: Questioning the Fundamen'
+    type: text
+  - name: text_114
+    label: text_114 · School of Architecture, Planning and Landscape at Newcastle
+      Unive
+    type: text
+  - name: text_115
+    label: 'text_115 · Urban Architecture: Foundational Teaching and Design Methods
+      in t'
+    type: text
+  - name: text_116
+    label: text_116 · Xusheng Huang｜2022｜Chinese Symposium on Architectural Education
+      i
+    type: text
+  - name: text_117
+    label: 'text_117 · Beijing: China Architecture & Building Press'
+    type: text
+  - name: text_118
+    label: 'text_118 · A Contested Place: Dongan Market in Republican Beijing'
+    type: text
+  - name: text_119
+    label: text_119 · Xusheng Huang | 2019 | 72nd Annual International Conference
+      of th
+    type: text
+  - name: text_120
+    label: text_120 · Providence, Rhode Island, U.S.A.
+    type: text
+  - name: text_121
+    label: 'text_121 · A Method of Design: Prof. Dietmar Eberle’s Teaching at SEU'
+    type: text
+  - name: text_122
+    label: 'text_122 · Xusheng Huang | 2019 | Advanced Research in Architecture Today:
+      2'
+    type: text
+  - name: text_123
+    label: text_123 · Southeast University, Nanjing, China
+    type: text
+  - name: text_124
+    label: 'text_124 · Spontaneity and Discipline: Modern Urban Spatial History through '
+    type: text
+  - name: text_125
+    label: 'text_125 · Xusheng Huang｜2018｜“One River, Four Cities” Young Scholars
+      Forum '
+    type: text
+  - name: text_126
+    label: text_126 · Tongji University, Shanghai, China
+    type: text
+  - name: text_127
+    label: 'text_127 · City and Architecture: Connecting First- and Second-Year Design
+      T'
+    type: text
+  - name: text_128
+    label: 'text_128 · Xusheng Huang｜2023｜Beginning Design: 2023 National Symposium
+      on F'
+    type: text
+  - name: text_129
+    label: 'text_129 · Topics and Methods: Second-Year Architectural Design Teaching'
+    type: text
+  - name: text_130
+    label: text_130 · Xusheng Huang｜2025｜Beijing University of Civil Engineering and
+      Ar
+    type: text
+  - name: text_131
+    label: 'text_131 · Architectural Design Theory and Methods: Plan Organization
+      and Fa'
+    type: text
+  - name: text_132
+    label: text_132 · Xusheng Huang｜2024｜School of Architecture and Art, Henan Polytech
+    type: text
+  - name: text_133
+    label: text_133 · Yantai University, Yantai, China
+    type: text
+  - name: text_134
+    label: text_134 · School of Architecture and Art Lecture Series
+    type: text
+  - name: text_135
+    label: text_135 · Digital approaches to urban history
+    type: text
+  - name: text_136
+    label: text_136 · Xusheng Huang | 2026 | Urbanism Lightning Talk with the LCAU
+      Visi
+    type: text
+  - name: text_137
+    label: text_137 · MIT
+    type: text
+  - name: text_138
+    label: text_138 · Street Vitality and Built Environment across Historical Periods
+      U
+    type: text
+  - name: text_139
+    label: text_139 · Yan Zhou, Xusheng Huang | 2026
+    type: text
+  - name: text_140
+    label: 'text_140 · ISUF 2026 — Unlocking Urban Dynamics: Exploring Intelligences
+      and'
+    type: text
+  - name: text_141
+    label: 'text_141 · Relief from the Megacity: Building Future Capacity'
+    type: text
+  - name: text_142
+    label: 'text_142 · Xusheng Huang | 2026 | Asian Urban Futures: Technology, Developme'
+    type: text
+  - name: text_143
+    label: text_143 · MIT, CRE Lecture Hall (9-354)
+    type: text
+- name: en-projects
+  label: English · projects
+  type: file
+  path: content/en/projects.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · Types and Forms of Public Space in Nanjing
+    type: text
+  - name: alt_001
+    label: 'alt_001 · Elements of Public Space in Nanjing: Streets'
+    type: text
+  - name: alt_002
+    label: 'alt_002 · Elements of Public Space in Nanjing: Squares'
+    type: text
+  - name: text_000
+    label: text_000 · Research | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Research
+    type: text
+  - name: text_008
+    label: text_008 · RESEARCH
+    type: text
+  - name: text_010
+    label: text_010 · Types and Forms of Public Space in Nanjing
+    type: text
+  - name: text_011
+    label: 'text_011 · Elements of Public Space in Nanjing: Streets'
+    type: text
+  - name: text_012
+    label: 'text_012 · Elements of Public Space in Nanjing: Squares'
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · School of Architecture, Southeast University
+    type: text
+  - name: text_051
+    label: text_051 · Nanjing, China
+    type: text
+- name: en-publications
+  label: English · publications
+  type: file
+  path: content/en/publications.json
+  format: json
+  fields:
+  - name: alt_010
+    label: 'alt_010 · Values, Methods and Organization in Architectural Education:
+      An I'
+    type: text
+  - name: alt_013
+    label: 'alt_013 · Architectural Structure: Theoretical Exploration and Teaching
+      Exe'
+    type: text
+  - name: alt_016
+    label: 'alt_016 · Architectural Journal, issue 03, 2024: Knowledge Frameworks
+      and D'
+    type: text
+  - name: alt_019
+    label: 'alt_019 · Architectural Program: Theoretical Exploration and Teaching
+      Exerc'
+    type: text
+  - name: alt_022
+    label: 'alt_022 · Building Practice and Design Teaching: Reflections on Southeast
+      U'
+    type: text
+  - name: alt_024
+    label: 'alt_024 · The Autonomy of the Envelope: Theoretical Exploration and Teachin'
+    type: text
+  - name: alt_027
+    label: 'alt_027 · The ETH Zurich Model: Building a Design-Centered Faculty Structur'
+    type: text
+  - name: alt_030
+    label: 'alt_030 · From City to Building: Decomposition and Integration in Architect'
+    type: text
+  - name: alt_033
+    label: 'alt_033 · Urban Architecture: Foundational Teaching and Design Methods
+      in t'
+    type: text
+  - name: alt_036
+    label: 'alt_036 · Decomposing and Communicating Foundational Knowledge: Experiments'
+    type: text
+  - name: alt_040
+    label: 'alt_040 · Lessons from International High-Quality Housing: Perspectives
+      on '
+    type: text
+  - name: alt_042
+    label: 'alt_042 · Realism toward an Ideal: Housing Design by Baumschlager Eberle
+      Ar'
+    type: text
+  - name: alt_045
+    label: 'alt_045 · Spatial Organization in Educational Buildings: Three Compact
+      Scho'
+    type: text
+  - name: alt_060
+    label: alt_060 · Planning Perspectives journal cover
+    type: text
+  - name: alt_062
+    label: 'alt_062 · The Transfer of Foreign Modernity in Beijing: The New Urban
+      Space'
+    type: text
+  - name: alt_064
+    label: 'alt_064 · Space, State, and Crowds: Urban Squares on Beijing’s Central
+      Axis'
+    type: text
+  - name: alt_066
+    label: 'alt_066 · Between a Government Project and a Commercial Space for Ordinary '
+    type: text
+  - name: alt_068
+    label: alt_068 · A Design Method — publication cover
+    type: text
+  - name: text_000
+    label: text_000 · Publications | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Publications
+    type: text
+  - name: text_008
+    label: text_008 · Publications
+    type: text
+  - name: text_009
+    label: text_009 · Architectural Design and Theory
+    type: text
+  - name: text_010
+    label: 'text_010 · Values, Methods and Organization in Architectural Education:
+      An I'
+    type: text
+  - name: text_011
+    label: text_011 · Xusheng Huang、Dietmar Eberle｜The Architect2026（02）
+    type: text
+  - name: text_012
+    label: text_012 · Read paper
+    type: text
+  - name: text_013
+    label: 'text_013 · Architectural Structure: Theoretical Exploration and Teaching
+      Exe'
+    type: text
+  - name: text_014
+    label: text_014 · Xusheng Huang｜New Architecture2025（06）：108–114。
+    type: text
+  - name: text_015
+    label: text_015 · Read paper
+    type: text
+  - name: text_016
+    label: 'text_016 · Knowledge Frameworks and Design Innovation: The Second-Year
+      Found'
+    type: text
+  - name: text_017
+    label: text_017 · Xusheng Huang｜Architectural Journal2024（03）：7–13。
+    type: text
+  - name: text_018
+    label: text_018 · Read paper
+    type: text
+  - name: text_019
+    label: 'text_019 · Architectural Program: Theoretical Exploration and Teaching
+      Exerc'
+    type: text
+  - name: text_020
+    label: text_020 · Xusheng Huang｜New Architecture2022（05）：117–123。
+    type: text
+  - name: text_021
+    label: text_021 · Read paper
+    type: text
+  - name: text_022
+    label: 'text_022 · Building Practice and Design Teaching: Reflections on Southeast
+      U'
+    type: text
+  - name: text_023
+    label: text_023 · Xusheng Huang｜Interior Design + Construction2021（11）：112–113。
+    type: text
+  - name: text_024
+    label: 'text_024 · The Autonomy of the Envelope: Theoretical Exploration and Teachin'
+    type: text
+  - name: text_025
+    label: text_025 · Xusheng Huang｜New Architecture2021（05）：90–94。
+    type: text
+  - name: text_026
+    label: text_026 · Read paper
+    type: text
+  - name: text_027
+    label: 'text_027 · The ETH Zurich Model: Building a Design-Centered Faculty Structur'
+    type: text
+  - name: text_028
+    label: text_028 · Dietmar Eberle, written by; Xusheng Huang, translator｜Architectur
+    type: text
+  - name: text_029
+    label: text_029 · Read paper
+    type: text
+  - name: text_030
+    label: 'text_030 · From City to Building: Decomposition and Integration in Architect'
+    type: text
+  - name: text_031
+    label: text_031 · Xusheng Huang、Yuan Zhu、Di Guo｜Architectural Journal2021（03）：95–99
+    type: text
+  - name: text_032
+    label: text_032 · Read paper
+    type: text
+  - name: text_033
+    label: 'text_033 · Urban Architecture: Foundational Teaching and Design Methods
+      in t'
+    type: text
+  - name: text_034
+    label: text_034 · Xusheng Huang｜2022Chinese Symposium on Architectural Education
+      an
+    type: text
+  - name: text_035
+    label: text_035 · Read paper
+    type: text
+  - name: text_036
+    label: 'text_036 · Decomposing and Communicating Foundational Knowledge: Experiments'
+    type: text
+  - name: text_037
+    label: text_037 · Yuan Zhu、Xusheng Huang、Di Guo｜2020—2021National Symposium on
+      Arch
+    type: text
+  - name: text_038
+    label: text_038 · Urban Spatial History and Heritage
+    type: text
+  - name: text_040
+    label: 'text_040 · Lessons from International High-Quality Housing: Perspectives
+      on '
+    type: text
+  - name: text_041
+    label: text_041 · Junhai Chen、Li Bao、Xusheng Huang、Di Guo、Hanqian Wang｜Chinese
+      & Ov
+    type: text
+  - name: text_042
+    label: 'text_042 · Realism toward an Ideal: Housing Design by Baumschlager Eberle
+      Ar'
+    type: text
+  - name: text_043
+    label: text_043 · Xusheng Huang｜Architecture Technique2024（07）：63–69。
+    type: text
+  - name: text_044
+    label: text_044 · Read paper
+    type: text
+  - name: text_045
+    label: 'text_045 · Spatial Organization in Educational Buildings: Three Compact
+      Scho'
+    type: text
+  - name: text_046
+    label: text_046 · Xusheng Huang｜Interior Design + Construction2021（07）：120–121。
+    type: text
+  - name: text_047
+    label: text_047 · Read paper
+    type: text
+  - name: text_048
+    label: text_048 · Urban Palimpsest Lab
+    type: text
+  - name: text_049
+    label: text_049 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_050
+    label: text_050 · School of Architecture, Southeast University
+    type: text
+  - name: text_051
+    label: text_051 · Nanjing, China
+    type: text
+  - name: text_060
+    label: 'text_060 · Spatial Informality, Urban Regularization, and Social Resistance:'
+    type: text
+  - name: text_061
+    label: 'text_061 · Huang, Xusheng｜Planning Perspectives 40 (2), 2025: 301–325.'
+    type: text
+  - name: text_062
+    label: 'text_062 · The Transfer of Foreign Modernity in Beijing: The New Urban
+      Space'
+    type: text
+  - name: text_063
+    label: 'text_063 · Huang, Xusheng｜Urban History 51, 2024: 171–197.'
+    type: text
+  - name: text_064
+    label: 'text_064 · Space, State, and Crowds: Urban Squares on Beijing’s Central
+      Axis'
+    type: text
+  - name: text_065
+    label: 'text_065 · Huang, Xusheng｜Architectural Theory Review 23 (2), 2019: 214–232.'
+    type: text
+  - name: text_066
+    label: 'text_066 · Between a Government Project and a Commercial Space for Ordinary '
+    type: text
+  - name: text_067
+    label: text_067 · Huang, Xusheng｜In Mobs and Microbes. Market Halls, Civic Order,
+      a
+    type: text
+  - name: text_068
+    label: text_068 · A Design Method
+    type: text
+  - name: text_069
+    label: text_069 · Dietmar Eberle、Florian Aicher, editors；translated by the teaching
+    type: text
+- name: en-research-squares
+  label: English · research-squares
+  type: file
+  path: content/en/research-squares.json
+  format: json
+  fields:
+  - name: alt_000
+    label: 'alt_000 · Elements of Public Space in Nanjing: Squares, page 1'
+    type: text
+  - name: alt_001
+    label: 'alt_001 · Elements of Public Space in Nanjing: Squares, page 2'
+    type: text
+  - name: alt_002
+    label: 'alt_002 · Elements of Public Space in Nanjing: Squares, page 3'
+    type: text
+  - name: text_000
+    label: 'text_000 · Elements of Public Space in Nanjing: Squares | Urban Palimpsest
+      L'
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: 'text_007 · Elements of Public Space in Nanjing: Squares'
+    type: text
+  - name: text_008
+    label: text_008 · Student Research Training Program (SRTP)
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-research-streets
+  label: English · research-streets
+  type: file
+  path: content/en/research-streets.json
+  format: json
+  fields:
+  - name: alt_000
+    label: 'alt_000 · Elements of Public Space in Nanjing: Streets, page 1'
+    type: text
+  - name: alt_001
+    label: 'alt_001 · Elements of Public Space in Nanjing: Streets, page 2'
+    type: text
+  - name: alt_002
+    label: 'alt_002 · Elements of Public Space in Nanjing: Streets, page 3'
+    type: text
+  - name: text_000
+    label: 'text_000 · Elements of Public Space in Nanjing: Streets | Urban Palimpsest
+      L'
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: 'text_007 · Elements of Public Space in Nanjing: Streets'
+    type: text
+  - name: text_008
+    label: text_008 · Student Research Training Program (SRTP)
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-research-types-forms
+  label: English · research-types-forms
+  type: file
+  path: content/en/research-types-forms.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · Types and Forms of Public Space in Nanjing, page 1
+    type: text
+  - name: alt_001
+    label: alt_001 · Types and Forms of Public Space in Nanjing, page 2
+    type: text
+  - name: alt_002
+    label: alt_002 · Types and Forms of Public Space in Nanjing, page 3
+    type: text
+  - name: alt_003
+    label: alt_003 · Types and Forms of Public Space in Nanjing, page 4
+    type: text
+  - name: alt_004
+    label: alt_004 · Types and Forms of Public Space in Nanjing, page 5
+    type: text
+  - name: alt_005
+    label: alt_005 · Types and Forms of Public Space in Nanjing, page 6
+    type: text
+  - name: alt_006
+    label: alt_006 · Types and Forms of Public Space in Nanjing, page 7
+    type: text
+  - name: alt_007
+    label: alt_007 · Types and Forms of Public Space in Nanjing, page 8
+    type: text
+  - name: alt_008
+    label: alt_008 · Types and Forms of Public Space in Nanjing, page 9
+    type: text
+  - name: alt_009
+    label: alt_009 · Types and Forms of Public Space in Nanjing, page 10
+    type: text
+  - name: alt_010
+    label: alt_010 · Types and Forms of Public Space in Nanjing, page 11
+    type: text
+  - name: alt_011
+    label: alt_011 · Types and Forms of Public Space in Nanjing, page 12
+    type: text
+  - name: alt_012
+    label: alt_012 · Types and Forms of Public Space in Nanjing, page 13
+    type: text
+  - name: alt_013
+    label: alt_013 · Types and Forms of Public Space in Nanjing, page 14
+    type: text
+  - name: alt_014
+    label: alt_014 · Types and Forms of Public Space in Nanjing, page 15
+    type: text
+  - name: text_000
+    label: text_000 · Types and Forms of Public Space in Nanjing | Urban Palimpsest
+      Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Types and Forms of Public Space in Nanjing
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-envelope
+  label: English · studio-envelope
+  type: file
+  path: content/en/studio-envelope.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Envelope
+    type: text
+  - name: alt_002
+    label: alt_002 · Envelope
+    type: text
+  - name: alt_003
+    label: alt_003 · Junke Zhao — envelope design
+    type: text
+  - name: alt_004
+    label: alt_004 · Xiangyu Bian — envelope design
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 03 Envelope
+    type: text
+  - name: text_008
+    label: text_008 · Focusing on facades and spatial boundaries, students explore
+      rela
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Jingyan Mao'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Youlu Xu'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Junke Zhao'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Xiangyu Bian'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-materiality
+  label: English · studio-materiality
+  type: file
+  path: content/en/studio-materiality.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Materiality
+    type: text
+  - name: alt_002
+    label: alt_002 · Yinyin Guo — materiality study, page 2
+    type: text
+  - name: alt_003
+    label: alt_003 · Materiality
+    type: text
+  - name: alt_004
+    label: alt_004 · Materiality
+    type: text
+  - name: alt_005
+    label: alt_005 · Hejun Wang — student work
+    type: text
+  - name: alt_006
+    label: alt_006 · Hejun Wang — student work
+    type: text
+  - name: alt_007
+    label: alt_007 · Yuanfeng Luo — student work
+    type: text
+  - name: alt_008
+    label: alt_008 · Yuanfeng Luo — student work
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 05 Materiality
+    type: text
+  - name: text_008
+    label: text_008 · Students compare the textures and light qualities of mortar,
+      wood
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Yinyin Guo'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Tianyu Ji'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Hejun Wang'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Yuanfeng Luo'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-place
+  label: English · studio-place
+  type: file
+  path: content/en/studio-place.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Place
+    type: text
+  - name: alt_002
+    label: alt_002 · Place
+    type: text
+  - name: alt_003
+    label: alt_003 · Sihan Li — student work
+    type: text
+  - name: alt_004
+    label: alt_004 · Junke Zhao — student work
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 01 Place
+    type: text
+  - name: text_008
+    label: text_008 · Beginning with site observation, students examine streets, riverb
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Jiazhen Zhu'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Xiangyu Li'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Sihan Li'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Junke Zhao'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-program
+  label: English · studio-program
+  type: file
+  path: content/en/studio-program.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Program
+    type: text
+  - name: alt_002
+    label: alt_002 · Program
+    type: text
+  - name: alt_003
+    label: alt_003 · Zhu Jiazhen — student work
+    type: text
+  - name: alt_004
+    label: alt_004 · Zhu Jiazhen — student work
+    type: text
+  - name: alt_005
+    label: alt_005 · Yuxiao Wang — student work
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 04 Program
+    type: text
+  - name: text_008
+    label: text_008 · Focusing on functional organization and area allocation, students
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Yu Jiang'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Jingyan Mao'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Zhu Jiazhen'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Yuxiao Wang'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-project
+  label: English · studio-project
+  type: file
+  path: content/en/studio-project.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Project
+    type: text
+  - name: alt_002
+    label: alt_002 · Project
+    type: text
+  - name: alt_003
+    label: alt_003 · Project
+    type: text
+  - name: alt_004
+    label: alt_004 · Project
+    type: text
+  - name: alt_005
+    label: alt_005 · Project
+    type: text
+  - name: alt_006
+    label: alt_006 · Project
+    type: text
+  - name: alt_007
+    label: alt_007 · Xiangyu Bian — student work
+    type: text
+  - name: alt_008
+    label: alt_008 · Xiangyu Bian — student work
+    type: text
+  - name: alt_009
+    label: alt_009 · Xiangyu Bian — student work
+    type: text
+  - name: alt_010
+    label: alt_010 · Zhang Xujia — student work
+    type: text
+  - name: alt_011
+    label: alt_011 · Zhang Xujia — student work
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 06 Project
+    type: text
+  - name: text_008
+    label: text_008 · Integrating studies of place, structure, envelope, program and
+      ma
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Ding Xin'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Zhang Junyi'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Xiangyu Bian'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Zhang Xujia'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-studio-structure
+  label: English · studio-structure
+  type: file
+  path: content/en/studio-structure.json
+  format: json
+  fields:
+  - name: alt_001
+    label: alt_001 · Structure
+    type: text
+  - name: alt_002
+    label: alt_002 · Structure
+    type: text
+  - name: alt_003
+    label: alt_003 · Structure
+    type: text
+  - name: alt_004
+    label: alt_004 · Structure
+    type: text
+  - name: alt_005
+    label: alt_005 · Yuxiao Wang — student work
+    type: text
+  - name: alt_006
+    label: alt_006 · Junke Zhao — student work
+    type: text
+  - name: text_000
+    label: text_000 · Student Work｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · 02 Structure
+    type: text
+  - name: text_008
+    label: text_008 · Building on the previous study of place, students investigate
+      str
+    type: text
+  - name: text_009
+    label: 'text_009 · Student: Ruiqi Lu'
+    type: text
+  - name: text_010
+    label: 'text_010 · Student: Yufei Dong'
+    type: text
+  - name: text_011
+    label: 'text_011 · Student: Yuxiao Wang'
+    type: text
+  - name: text_012
+    label: 'text_012 · Student: Junke Zhao'
+    type: text
+  - name: text_013
+    label: text_013 · Urban Palimpsest Lab
+    type: text
+  - name: text_014
+    label: text_014 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_015
+    label: text_015 · School of Architecture, Southeast University
+    type: text
+  - name: text_016
+    label: text_016 · Nanjing, China
+    type: text
+- name: en-teaching
+  label: English · teaching
+  type: file
+  path: content/en/teaching.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · Place
+    type: text
+  - name: alt_001
+    label: alt_001 · Structure
+    type: text
+  - name: alt_002
+    label: alt_002 · Envelope
+    type: text
+  - name: alt_003
+    label: alt_003 · Program
+    type: text
+  - name: alt_004
+    label: alt_004 · Materiality
+    type: text
+  - name: alt_005
+    label: alt_005 · Project
+    type: text
+  - name: text_000
+    label: text_000 · Teaching｜Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Place
+    type: text
+  - name: text_008
+    label: text_008 · View student work
+    type: text
+  - name: text_009
+    label: text_009 · Structure
+    type: text
+  - name: text_010
+    label: text_010 · View student work
+    type: text
+  - name: text_011
+    label: text_011 · Envelope
+    type: text
+  - name: text_012
+    label: text_012 · View student work
+    type: text
+  - name: text_013
+    label: text_013 · Program
+    type: text
+  - name: text_014
+    label: text_014 · View student work
+    type: text
+  - name: text_015
+    label: text_015 · Materiality
+    type: text
+  - name: text_016
+    label: text_016 · View student work
+    type: text
+  - name: text_017
+    label: text_017 · Project
+    type: text
+  - name: text_018
+    label: text_018 · View student work
+    type: text
+  - name: text_019
+    label: text_019 · Urban Palimpsest Lab
+    type: text
+  - name: text_020
+    label: text_020 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_021
+    label: text_021 · School of Architecture, Southeast University
+    type: text
+  - name: text_022
+    label: text_022 · Nanjing, China
+    type: text
+- name: en-team
+  label: English · team
+  type: file
+  path: content/en/team.json
+  format: json
+  fields:
+  - name: alt_000
+    label: alt_000 · Xusheng Huang portrait
+    type: text
+  - name: alt_010
+    label: alt_010 · Yan Zhou portrait
+    type: text
+  - name: alt_011
+    label: alt_011 · Xiangyu Bian portrait
+    type: text
+  - name: alt_012
+    label: alt_012 · Jiamin Yu portrait
+    type: text
+  - name: alt_013
+    label: alt_013 · Qi Gui portrait
+    type: text
+  - name: alt_014
+    label: alt_014 · Jinming Zou portrait
+    type: text
+  - name: text_000
+    label: text_000 · Team | Urban Palimpsest Lab
+    type: text
+  - name: text_001
+    label: text_001 · Urban Palimpsest Lab
+    type: text
+  - name: text_007
+    label: text_007 · Xusheng Huang
+    type: text
+  - name: text_008
+    label: text_008 · Xusheng Huang is an Associate Professor in the Department of
+      Arch
+    type: text
+  - name: text_009
+    label: text_009 · His research focuses on architectural design and theory, urban
+      de
+    type: text
+  - name: text_010
+    label: text_010 · In collaboration with Dietmar Eberle, Professor Emeritus at
+      ETH Z
+    type: text
+  - name: text_011
+    label: text_011 · Urban Palimpsest Lab
+    type: text
+  - name: text_012
+    label: text_012 · huang_xusheng@seu.edu.cn
+    type: text
+  - name: text_013
+    label: text_013 · School of Architecture, Southeast University
+    type: text
+  - name: text_014
+    label: text_014 · Nanjing, China
+    type: text
+  - name: text_040
+    label: text_040 · Team
+    type: text
+  - name: text_050
+    label: text_050 · Yan Zhou
+    type: text
+  - name: text_051
+    label: text_051 · Digital Urban Design
+    type: text
+  - name: text_052
+    label: text_052 · 1053894865@qq.com
+    type: text
+  - name: text_053
+    label: text_053 · Xiangyu Bian
+    type: text
+  - name: text_054
+    label: text_054 · Cultural centers and public space design
+    type: text
+  - name: text_055
+    label: text_055 · bian_xiangyu@seu.edu.cn
+    type: text
+  - name: text_056
+    label: text_056 · Jiamin Yu
+    type: text
+  - name: text_057
+    label: text_057 · Assessing inclusivity in urban squares
+    type: text
+  - name: text_058
+    label: text_058 · yu_jiamin@seu.edu.cn
+    type: text
+  - name: text_059
+    label: text_059 · Qi Gui
+    type: text
+  - name: text_061
+    label: text_061 · gui_qi@seu.edu.cn
+    type: text
+  - name: text_062
+    label: text_062 · Jinming Zou
+    type: text
+  - name: text_064
+    label: text_064 · zou_jinming@seu.edu.cn
+    type: text
