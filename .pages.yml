@@ -1941,6 +1941,63 @@ content:
   - name: text_064
     label: text_064 · zou_jinming@seu.edu.cn
     type: text
+  - name: text_100
+    label: 招贤纳士 · 招贤纳士
+    type: text
+  - name: text_101
+    label: 招贤纳士 · 长期招收硕士研究生、科研助理、兼职科研助理，热忱欢迎具有科研热情，并对课题组研究方向感兴趣
+    type: text
+  - name: text_102
+    label: 招贤纳士 · 硕士研究生
+    type: text
+  - name: text_103
+    label: 招贤纳士 · 具有相关专业背景和实践经验，本科以上学历；
+    type: text
+  - name: text_104
+    label: 招贤纳士 · 对城市空间分析、历史与研究、建筑设计、历史和理论有兴趣者；
+    type: text
+  - name: text_105
+    label: 招贤纳士 · 符合东南大学硕士招收条件。
+    type: text
+  - name: text_106
+    label: 招贤纳士 · 科研助理
+    type: text
+  - name: text_107
+    label: 招贤纳士 · 具有相关专业背景和实践经验，硕士以上学历；
+    type: text
+  - name: text_108
+    label: 招贤纳士 · 入职后主要协助开展科研项目管理、数据处理、文献整理、图表制作、报告撰写及论文写作等科研及行
+    type: text
+  - name: text_109
+    label: 招贤纳士 · 工作积极主动，善于沟通，注重团队合作和协同创新；
+    type: text
+  - name: text_110
+    label: 招贤纳士 · 符合东南大学科研助理招收条件，能够在南京稳定开展线下全职工作。
+    type: text
+  - name: text_111
+    label: 招贤纳士 · 兼职科研助理
+    type: text
+  - name: text_112
+    label: 招贤纳士 · 具有相关专业背景和实践经验，本科以上学历；
+    type: text
+  - name: text_113
+    label: 招贤纳士 · 入职后主要协助开展科研项目管理、数据处理、文献整理、图表制作、报告撰写及论文写作等科研及行
+    type: text
+  - name: text_114
+    label: 招贤纳士 · 工作积极主动，善于沟通，注重团队合作和协同创新；
+    type: text
+  - name: text_115
+    label: 招贤纳士 · 港澳台硕士研究生
+    type: text
+  - name: text_116
+    label: 招贤纳士 · 特别欢迎来自香港、澳门、台湾地区的学生申请加入本课题组。
+    type: text
+  - name: text_117
+    label: 招贤纳士 · 具体申请条件及招生流程请以东南大学官方发布的招生简章为准。
+    type: text
+  - name: text_118
+    label: 招贤纳士 · 联系黄旭升副教授
+    type: text
 - name: en-commercial
   label: English · commercial
   type: file
@@ -3326,4 +3383,61 @@ content:
     type: text
   - name: text_064
     label: text_064 · zou_jinming@seu.edu.cn
+    type: text
+  - name: text_100
+    label: 招贤纳士 · Join Us
+    type: text
+  - name: text_101
+    label: 招贤纳士 · We welcome applications on an ongoing basis f
+    type: text
+  - name: text_102
+    label: 招贤纳士 · Master’s Students
+    type: text
+  - name: text_103
+    label: '招贤纳士 · A relevant academic background and practical '
+    type: text
+  - name: text_104
+    label: '招贤纳士 · An interest in urban spatial analysis, urban '
+    type: text
+  - name: text_105
+    label: 招贤纳士 · Meet Southeast University’s admission require
+    type: text
+  - name: text_106
+    label: 招贤纳士 · Research Assistants
+    type: text
+  - name: text_107
+    label: '招贤纳士 · A relevant academic background and practical '
+    type: text
+  - name: text_108
+    label: 招贤纳士 · Assist with research and administrative work,
+    type: text
+  - name: text_109
+    label: 招贤纳士 · Be proactive, communicate effectively, and va
+    type: text
+  - name: text_110
+    label: '招贤纳士 · Meet Southeast University’s requirements for '
+    type: text
+  - name: text_111
+    label: 招贤纳士 · Part-Time Research Assistants
+    type: text
+  - name: text_112
+    label: '招贤纳士 · A relevant academic background and practical '
+    type: text
+  - name: text_113
+    label: 招贤纳士 · Assist with research and administrative work,
+    type: text
+  - name: text_114
+    label: 招贤纳士 · Be proactive, communicate effectively, and va
+    type: text
+  - name: text_115
+    label: 招贤纳士 · Master’s Applicants from Hong Kong, Macao and
+    type: text
+  - name: text_116
+    label: 招贤纳士 · We particularly welcome applications from stu
+    type: text
+  - name: text_117
+    label: 招贤纳士 · Please refer to Southeast University’s offici
+    type: text
+  - name: text_118
+    label: 招贤纳士 · Contact Associate Professor Xusheng Huang
     type: text
