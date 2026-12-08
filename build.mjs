@@ -5,6 +5,7 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 const dist=path.join(root,'dist');
 fs.mkdirSync(dist,{recursive:true});
 for(const dir of ['media','pdf']){const source=path.join(root,dir);if(fs.existsSync(source))fs.cpSync(source,path.join(dist,dir),{recursive:true});}
+const imageVariants=JSON.parse(fs.readFileSync(path.join(root,'image-variants.json'),'utf8'));
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const englishUI=Object.entries(JSON.parse(fs.readFileSync(path.join(root,'english-ui.json'),'utf8'))).sort((a,b)=>b[0].length-a[0].length);
 const translateUI=value=>englishUI.reduce((text,[zh,en])=>text.replaceAll(zh,en),value);
@@ -40,6 +41,13 @@ for(const name of ['index','team','publications','projects','teaching','contact'
   if(!(key in data))throw Error(`缺少字段 ${name} ${key}`);
   let value=data[key];if(key.startsWith('image_')&&value.startsWith('/media/'))value=value.slice(1);
   return esc(value);
+ });
+ let imageIndex=0;
+ output=output.replace(/<img\b[^>]*>/g,tag=>{
+  tag=tag.replace(/src="([^"]+)"/,(_,src)=>`src="${imageVariants[src]||src}"`);
+  tag=tag.replace(/\s(?:loading|decoding|fetchpriority)="[^"]*"/g,'');
+  const priority=imageIndex++===0;
+  return tag.replace('<img','<img decoding="async" '+(priority?'loading="eager" fetchpriority="high"':'loading="lazy"'));
  });
  const currentPage=name.startsWith('studio-')?'teaching.html':name.startsWith('research-')?'projects.html':name+'.html';
  output=output.replace(/<nav>.*?<\/nav>/s,nav=>nav.replace(/<a\b[^>]*>/g,tag=>{
